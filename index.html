@@ -226,6 +226,8 @@ button,.opt,.cell,.vcard{touch-action:manipulation;-webkit-tap-highlight-color:t
 <script src="auth.js"></script>
 <script src="nav.js?v=1"></script>
 <script src="share.js?v=1"></script>
+<script src="xarita-davlatlar.js"></script>
+<script src="fig.js?v=1"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script src="yordamchi.js" defer></script>
 <script>
@@ -645,6 +647,7 @@ function renderExam(){
   let body="";
   if(it.kind==="closed"){
     body += `<p class="qtext">${esc(it.q)}</p>`;
+    if(it.fig) body += `<img class="map" data-fig="${esc(JSON.stringify(it.fig))}" alt="${it.fig.box?"Xarita":"Eyler-Venn diagrammasi"}" width="640" onload="this.style.maxWidth=Math.min(720,Math.round(this.naturalWidth*1.5))+'px'">${it.fig.box?`<p class="note zoomhint">Xarita «O'zing O'rgan» xaritasi asosida chizilgan. Kattalashtirish uchun ustiga bosing.</p>`:""}`;
     if(it.img) body += `<img class="map" src="${IMGS[it.img]||it.img}" alt="${esc(it.alt||"")}" onload="this.style.maxWidth=Math.min(720,Math.round(this.naturalWidth*1.5))+'px'"><p class="note zoomhint">Rasmni kattalashtirish uchun ustiga bosing.</p>`;
     if(it.extra && !it.bank) body += `<div class="extra">${extraHtml(it.extra)}</div>`;
     if(it.bank) body += `<p class="note">33–35-topshiriqlar uchun umumiy javoblar:</p>`;
@@ -688,6 +691,7 @@ function renderExam(){
   document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ const l=b.dataset.l; st.answers[it.n]= st.answers[it.n]===l?undefined:l; save(); renderExam(); });
   document.querySelectorAll(".cell").forEach(b=>b.onclick=()=>go(+b.dataset.i));
   $("#prev").onclick=()=>go(st.cur-1); $("#next").onclick=()=>go(st.cur+1);
+  if(window.OZFIG) OZFIG.fill($("#app"));
   $("#flag").onclick=()=>{ st.flags[it.n]=!st.flags[it.n]; save(); renderExam(); };
   $("#finish").onclick=()=>{ st.confirm=true; save(); renderExam(); window.scrollTo(0,0); };
   if(st.confirm){ $("#yes").onclick=finish; $("#no").onclick=()=>{ st.confirm=false; save(); renderExam(); }; }
