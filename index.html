@@ -694,7 +694,7 @@ function renderExam(){
   tick();
 }
 function go(i){ if(i<0||i>=DATA.length) return; st.cur=i; save(); renderExam(); window.scrollTo({top:0}); }
-function finish(){ st.phase="result"; st.confirm=false; save(); render(); window.scrollTo(0,0); submitAttempt(); }
+function finish(){ st.phase="result"; st.confirm=false; if(!st.aid){ try{ st.aid=crypto.randomUUID(); }catch(e){} } save(); render(); window.scrollTo(0,0); submitAttempt(); }
 
 function tick(){
   const el=$("#timer"); if(!el||st.phase!=="exam") return;
