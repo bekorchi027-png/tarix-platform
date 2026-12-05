@@ -416,9 +416,10 @@ function render(){
 }
 
 // Variant catalogue: hero with own progress, search + series chips, numbered cards.
-const SERIES=[["all","Hammasi"],["tms26","TMS 2026"],["tms25","TMS 2025"],["quadro","Quadro"],["ms","Milliy sertifikat"],["tl","TESTLIDER"],["diag","Diagnostik"],["boshqa","Boshqa"]];
+const SERIES=[["all","Hammasi"],["oz","O‘zimizniki"],["tms26","TMS 2026"],["tms25","TMS 2025"],["quadro","Quadro"],["ms","Milliy sertifikat"],["tl","TESTLIDER"],["diag","Diagnostik"],["boshqa","Boshqa"]];
 function seriesOf(v){
   const t=v.title+" "+v.src;
+  if(/^oz-/.test(v.id)) return "oz";
   if(/TMS.*2026/.test(v.title)) return "tms26";
   if(/TMS.*2025/.test(v.title)) return "tms25";
   if(/Quadro/i.test(v.title)) return "quadro";

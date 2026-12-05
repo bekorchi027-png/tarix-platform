@@ -59,5 +59,6 @@
 {"id": "mock5", "title": "58-variant (MOCK 5, Shomurodov)", "src": "U. Shomurodov (@Universal_tarix)", "key": "muallif kaliti", "file": "tests/mock5.json"},
 {"id": "bt27-03", "title": "64-variant (Boltayev 2026–27, 3-variant)", "src": "J. Boltayev (@TESTLIDER)", "key": "muallif kaliti", "file": "tests/bt27-03.json"},
 {"id": "rz-02", "title": "65-variant (Ro‘zmatov 2-variant, HISTORY PRO)", "src": "T. Ro‘zmatov (HISTORY PRO, @Tarixdan_testlar_BH)", "key": "muallif kaliti", "file": "tests/rz-02.json"},
-{"id": "tms36", "title": "66-variant (TMS 36-variant, 31-oktabr namuna III)", "src": "Z. Jumanazarov, B. Hikmatov, H. Xoldorov (@Tarix_tilsimi)", "key": "muallif kaliti", "file": "tests/tms36.json"}
+{"id": "tms36", "title": "66-variant (TMS 36-variant, 31-oktabr namuna III)", "src": "Z. Jumanazarov, B. Hikmatov, H. Xoldorov (@Tarix_tilsimi)", "key": "muallif kaliti", "file": "tests/tms36.json"},
+{"id": "oz-01", "title": "67-variant (O‘zing O‘rgan 1, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-01.json"}
 ]
