@@ -307,12 +307,13 @@ textarea{resize:vertical;min-height:180px;line-height:1.5}
 @media (max-width:600px){.wrap{padding:12px 12px 32px}.card{padding:16px}.hub{grid-template-columns:1fr 1fr;gap:8px}.mode{padding:12px}.mode b{font-size:17px}.mode span{font-size:12.5px}.mode .ic{width:36px;height:36px}}
 @media (max-width:360px){.hub{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="dizayn.css?v=3">
+<link rel="stylesheet" href="dizayn.css?v=4">
 <script src="dizayn.js?v=3" defer></script>
 </head><body>
 <main class="wrap" id="app"><p class="note">Yuklanmoqda…</p></main>
 <script src="vendor/supabase-2.75.0.js"></script>
 <script src="auth.js"></script>
+<script src="nav.js?v=1"></script>
 <script src="yordamchi.js" defer></script>
 <script src="mashq-data.js"></script>
 <script src="vendor/leaflet/leaflet.js"></script>
@@ -390,6 +391,7 @@ const points = (ok, msLeft, dur) => ok ? Math.round(500 + 500*Math.max(0, msLeft
 
 // ---------- Hub ----------
 const ICON = {
+  ms:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>',
   mavzu:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 12h4"/></svg>',
   dtm:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg>',
   carx:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>',
@@ -401,6 +403,7 @@ const ICON = {
   kartochka:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>'
 };
 const MODES = [
+  ["ms","Milliy sertifikat","66 ta to'liq variant: 45 topshiriq, 90 daqiqa, haqiqiy imtihon kabi. Daraja, tahlil va Telegram orqali sertifikat.","Yakka"],
   ["mavzu","Mavzuli testlar","Darslik mavzulari bo'yicha Kahoot uslubidagi testlar: vaqt o'qi, ketma-ketlik, moslashtirish, manba, xarita, noto'g'ri fikr, yozma javob va boshqa metodlar. Yakka yoki sinf bilan.","Yakka · Sinf bilan"],
   ["dtm","DTM testlari","BMBA namunasidagi 30 talik bloklar: 3,1 ballik savollar, vaqt va tahlil bilan. Variant tanlang yoki tasodifiy blok yeching.","Yakka"],
   ["carx","Tasodifiy g'ildirak","O'quvchilar ismini kiriting, g'ildirak aylanib kimdadir to'xtaydi. Xohlasangiz, unga tasodifiy savol chiqadi.","Darsda"],
@@ -411,14 +414,14 @@ const MODES = [
   ["xronologiya","Xronologiya","Tarixiy voqealarni sodir bo'lgan tartibida joylashtiring.","Yakka"],
   ["kartochka","Kartochkalar","Yozma topshiriqlar asosida savol-javob kartochkalari: o'ylang, ag'daring, o'zingizni baholang.","Yakka"]
 ];
-const HUB_SECT = [["Testlar","darslik, DTM va vaqtga qarshi","mavzu dtm viktorina"],["Sinf bilan","dars paytida birga o'ynash","jonli carx"],["Xarita va vaqt","joy va sanalarni mustahkamlash","xarita joylar xronologiya"],["Takrorlash","yozma javoblarni yodlash","kartochka"]];
+const HUB_SECT = [["Testlar","sertifikat, darslik, DTM va vaqtga qarshi","ms mavzu dtm viktorina"],["Sinf bilan","dars paytida birga o'ynash","jonli carx"],["Xarita va vaqt","joy va sanalarni mustahkamlash","xarita joylar xronologiya"],["Takrorlash","yozma javoblarni yodlash","kartochka"]];
 function viewHub(){
-  $("#app").innerHTML = `<section class="hero slim"><svg class="rosette" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d28a"/><stop offset="1" stop-color="#b8862b"/></linearGradient></defs><g class="spin" fill="none" stroke="url(#rg)"><circle cx="200" cy="200" r="192" stroke-width="1.5" opacity=".55"/><circle cx="200" cy="200" r="178" stroke-width="1" opacity=".4" stroke-dasharray="2 6"/><path stroke-width="2.2" opacity=".9" d="M316.7 316.7 L83.3 316.7 L83.3 83.3 L316.7 83.3Z M200.0 365.0 L35.0 200.0 L200.0 35.0 L365.0 200.0Z"/><path stroke-width="1.4" opacity=".7" d="M263.1 47.6 L284.9 115.1 L352.4 136.9 L320.0 200.0 L352.4 263.1 L284.9 284.9 L263.1 352.4 L200.0 320.0 L136.9 352.4 L115.1 284.9 L47.6 263.1 L80.0 200.0 L47.6 136.9 L115.1 115.1 L136.9 47.6 L200.0 80.0Z"/><circle cx="200" cy="200" r="118" stroke-width="1.2" opacity=".5"/><path stroke-width="1.8" opacity=".85" d="M238.3 292.4 L107.6 238.3 L161.7 107.6 L292.4 161.7Z M161.7 292.4 L107.6 161.7 L238.3 107.6 L292.4 238.3Z"/><path stroke-width="1.2" opacity=".65" d="M200.0 130.0 L210.1 149.0 L226.8 135.3 L228.9 156.8 L249.5 150.5 L243.2 171.1 L264.7 173.2 L251.0 189.9 L270.0 200.0 L251.0 210.1 L264.7 226.8 L243.2 228.9 L249.5 249.5 L228.9 243.2 L226.8 264.7 L210.1 251.0 L200.0 270.0 L189.9 251.0 L173.2 264.7 L171.1 243.2 L150.5 249.5 L156.8 228.9 L135.3 226.8 L149.0 210.1 L130.0 200.0 L149.0 189.9 L135.3 173.2 L156.8 171.1 L150.5 150.5 L171.1 156.8 L173.2 135.3 L189.9 149.0Z"/><circle cx="200" cy="200" r="40" stroke-width="2" opacity=".9"/><path stroke-width="1.4" opacity=".8" d="M213.0 168.6 L211.3 188.7 L231.4 187.0 L216.0 200.0 L231.4 213.0 L211.3 211.3 L213.0 231.4 L200.0 216.0 L187.0 231.4 L188.7 211.3 L168.6 213.0 L184.0 200.0 L168.6 187.0 L188.7 188.7 L187.0 168.6 L200.0 184.0Z"/></g></svg><div class="eyebrow">O'zing O'rgan · Tarix</div><h1>Mashq va o'yinlar</h1>
+  $("#app").innerHTML = `<section class="hero slim"><svg class="rosette" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d28a"/><stop offset="1" stop-color="#b8862b"/></linearGradient></defs><g class="spin" fill="none" stroke="url(#rg)"><circle cx="200" cy="200" r="192" stroke-width="1.5" opacity=".55"/><circle cx="200" cy="200" r="178" stroke-width="1" opacity=".4" stroke-dasharray="2 6"/><path stroke-width="2.2" opacity=".9" d="M316.7 316.7 L83.3 316.7 L83.3 83.3 L316.7 83.3Z M200.0 365.0 L35.0 200.0 L200.0 35.0 L365.0 200.0Z"/><path stroke-width="1.4" opacity=".7" d="M263.1 47.6 L284.9 115.1 L352.4 136.9 L320.0 200.0 L352.4 263.1 L284.9 284.9 L263.1 352.4 L200.0 320.0 L136.9 352.4 L115.1 284.9 L47.6 263.1 L80.0 200.0 L47.6 136.9 L115.1 115.1 L136.9 47.6 L200.0 80.0Z"/><circle cx="200" cy="200" r="118" stroke-width="1.2" opacity=".5"/><path stroke-width="1.8" opacity=".85" d="M238.3 292.4 L107.6 238.3 L161.7 107.6 L292.4 161.7Z M161.7 292.4 L107.6 161.7 L238.3 107.6 L292.4 238.3Z"/><path stroke-width="1.2" opacity=".65" d="M200.0 130.0 L210.1 149.0 L226.8 135.3 L228.9 156.8 L249.5 150.5 L243.2 171.1 L264.7 173.2 L251.0 189.9 L270.0 200.0 L251.0 210.1 L264.7 226.8 L243.2 228.9 L249.5 249.5 L228.9 243.2 L226.8 264.7 L210.1 251.0 L200.0 270.0 L189.9 251.0 L173.2 264.7 L171.1 243.2 L150.5 249.5 L156.8 228.9 L135.3 226.8 L149.0 210.1 L130.0 200.0 L149.0 189.9 L135.3 173.2 L156.8 171.1 L150.5 150.5 L171.1 156.8 L173.2 135.3 L189.9 149.0Z"/><circle cx="200" cy="200" r="40" stroke-width="2" opacity=".9"/><path stroke-width="1.4" opacity=".8" d="M213.0 168.6 L211.3 188.7 L231.4 187.0 L216.0 200.0 L231.4 213.0 L211.3 211.3 L213.0 231.4 L200.0 216.0 L187.0 231.4 L188.7 211.3 L168.6 213.0 L184.0 200.0 L168.6 187.0 L188.7 188.7 L187.0 168.6 L200.0 184.0Z"/></g></svg><div class="eyebrow">O'zing O'rgan · Tarix</div><h1>Barcha bo'limlar</h1>
   <p>Testlardagi savollar va tarixiy voqealar asosida turli usullarda takrorlang. Hisobsiz ham ishlaydi; <a href="#" id="hsign">ro'yxatdan o'tsangiz</a>, ballaringiz kabinetda saqlanadi va reytingda ko'rinadi.</p></section>
-  ${HUB_SECT.map(([h,sub,ids]) => `<h2 class="mz-h hub-h">${h} <small>${sub}</small></h2><div class="hub">${ids.split(" ").map(id => MODES.find(m => m[0]===id)).filter(Boolean).map(([id,t,d,who])=>`<a class="mode" href="#${id}"><span class="ic">${ICON[id]}</span><b>${t}</b><span>${d}</span><em>${who}</em></a>`).join("")}</div>`).join("")}`;
+  ${HUB_SECT.map(([h,sub,ids]) => `<h2 class="mz-h hub-h">${h} <small>${sub}</small></h2><div class="hub">${ids.split(" ").map(id => MODES.find(m => m[0]===id)).filter(Boolean).map(([id,t,d,who])=>`<a class="mode" href="${id==="ms"?"/#variantlar":"#"+id}"><span class="ic">${ICON[id]}</span><b>${t}</b><span>${d}</span><em>${who}</em></a>`).join("")}</div>`).join("")}`;
   $("#hsign").onclick = e => { e.preventDefault(); OZ.user ? OZ.open() : OZ.open("signup"); };
 }
-const back = `<a class="btn ghost" href="#">← Barcha mashqlar</a>`;
+const back = `<a class="btn ghost" href="#">← Barcha bo'limlar</a>`;
 
 // ---------- Random wheel ----------
 const WHEEL_COLORS = ["#c0392b","#1f5fa8","#b7791f","#2d7d46","#7d3c98","#16808a","#a8432f","#4a5d8f","#8a6d1f","#3b7a57"];
@@ -807,11 +810,13 @@ function topicRow(t, R, showBook){
   const bp = bobParts(t), mn = (t.id.match(/-M(\d+)$/)||[])[1]||"";
   return `<a class="mz-row" href="#mavzu/${esc(t.id)}"><span class="mz-n num">${esc(mn)}</span><span class="mz-t"><b>${esc(String(t.mavzu).replace(/^\d+\s*-\s*mavzu\.\s*/i,""))}</b>${showBook?`<small>${esc(t.sinf>11?t.fan:t.sinf+"-sinf · "+t.fan)}${t.id.startsWith("E-")?" (eski nashr)":""} · ${esc(bp.lab)}</small>`:""}</span>${statusHtml(R[t.id])}</a>`;
 }
-async function viewMavzu(arg){
+async function viewMavzu(arg, qs){
   const list = await mavzuList();
   const books = mavzuBooks(list);
   if(arg && books.some(b => b.k===arg)) return mavzuBook(books.find(b => b.k===arg), list);
   if(arg) return mavzuTopic(arg);
+  // "#mavzu?sinf=8" (grade buttons on the home page) opens the library filtered to that grade.
+  if(qs && qs.get("sinf")){ store.set("oz-mavzu-filtr", Object.assign({fan:"", sinf:"", nashr:"", q:""}, store.get("oz-mavzu-filtr", {}), {sinf:qs.get("sinf"), q:""})); history.replaceState(null, "", "#mavzu"); }
   const R = NAT.get(), F = Object.assign({fan:"", sinf:"", nashr:"", q:""}, store.get("oz-mavzu-filtr", {}));
   const done = list.filter(t => R[t.id]).length;
   const last = list.find(t => t.id === store.get("oz-mavzu-oxirgi", ""));

@@ -207,7 +207,7 @@ button,.opt,.cell,.vcard{touch-action:manipulation;-webkit-tap-highlight-color:t
   .progress{display:none}
 }
 </style>
-<link rel="stylesheet" href="dizayn.css?v=3">
+<link rel="stylesheet" href="dizayn.css?v=4">
 <script src="dizayn.js?v=3" defer></script>
 
 </head><body>
@@ -221,6 +221,7 @@ button,.opt,.cell,.vcard{touch-action:manipulation;-webkit-tap-highlight-color:t
 
 <script src="vendor/supabase-2.75.0.js"></script>
 <script src="auth.js"></script>
+<script src="nav.js?v=1"></script>
 <script src="yordamchi.js" defer></script>
 <script>
 const SB_URL = "https://nhwzwqjbwwzvqxvdbecc.supabase.co";
@@ -243,7 +244,7 @@ function fresh(){ return {phase:"start", cur:0, answers:{}, flags:{}, endAt:null
 function loadOf(id){ try{ return JSON.parse(localStorage.getItem(keyOf(id))); }catch(e){ return null; } }
 function save(){ if(!vid) return; try{ localStorage.setItem(keyOf(vid), JSON.stringify(st)); localStorage.setItem(SEL, vid); }catch(e){} }
 function openVariant(id){ vid=id; V=VARIANTS.find(v=>v.id===id); DATA=V.items; st=loadOf(id)||fresh(); }
-function closeVariant(){ vid=null; V=null; DATA=[]; st=fresh(); try{ localStorage.removeItem(SEL); }catch(e){} render(); window.scrollTo(0,0); }
+function closeVariant(){ vid=null; V=null; DATA=[]; st=fresh(); try{ localStorage.removeItem(SEL); }catch(e){} if(location.hash!=="#variantlar") history.replaceState(null,"","/#variantlar"); render(); window.scrollTo(0,0); }
 async function boot(){
   $("#app").innerHTML = `<p class="note">Testlar yuklanmoqda…</p>`;
   try{
@@ -260,7 +261,7 @@ async function boot(){
   }catch(e){
     $("#app").innerHTML = `<section class="cover"><h1>Testlarni yuklab bo'lmadi</h1><p class="note">Internet aloqasini tekshirib, sahifani yangilang.</p></section>`; return;
   }
-  try{ const s=localStorage.getItem(SEL); if(s && VARIANTS.some(v=>v.id===s)) openVariant(s); }catch(e){}
+  try{ const s=localStorage.getItem(SEL), o=s&&loadOf(s); if(s && VARIANTS.some(v=>v.id===s) && o && o.phase==="exam") openVariant(s); }catch(e){}
   // A link like /?v=ms6 (from the site helper) opens that variant's start page.
   try{ const pv=new URLSearchParams(location.search).get("v"); if(pv && VARIANTS.some(v=>v.id===pv)){ openVariant(pv); save(); } if(pv) history.replaceState(null,"",location.pathname+location.hash); }catch(e){}
   if(VARIANTS.length===1 && !vid) openVariant(VARIANTS[0].id);
@@ -447,18 +448,93 @@ function drawCards(){
   try{ sessionStorage.setItem("tarix-royxat-filtr", JSON.stringify(LF)); }catch(e){}
 }
 function pick(id){ openVariant(id); save(); render(); window.scrollTo(0,0); }
-function renderList(){
+// Home (/) = where every part of the site starts; /#variantlar = the Milliy sertifikat catalogue.
+function renderList(){ return location.hash==="#variantlar" ? renderCatalog() : renderHome(); }
+const FOOT=`<footer class="ozfoot"><b>O'zing O'rgan</b><p>Savollar mualliflari: @Onlinetarix_chi (A. Fozilov); Z. Jumanazarov, B. Hikmatov, H. Xoldorov (@Tarixdan_testlar_BH); J. Boltayev, J. Abdurashidov, Sh. Jabborov (@TESTLIDER), M. Halimov (@TARIX_TILSIMI), F. Qo‘chqorov. Daraja rasmiy Rash hisobi emas, xom ball asosida taxminiy ko'rsatiladi.</p></footer>`;
+const HI=p=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+function lsj(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v); }catch(e){ return d; } }
+function renderHome(){
+  const sts=VARIANTS.map(statOf), done=sts.filter(x=>x.k==="done").length;
+  const run=VARIANTS.find((v,i)=>sts[i].k==="run");
+  const mzLast=lsj("oz-mavzu-oxirgi",""), mzDone=Object.keys(lsj("oz-mavzu-natija",{})).length;
+  const M="/mashqlar.html";
+  const cont=[];
+  if(run) cont.push(`<button class="cont-it" id="cont" style="--c:#6d7dff"><i>${HI('<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>')}</i><span><small>Sertifikat testi · davom etmoqda</small><b>${esc(run.title)}</b></span><em>→</em></button>`);
+  if(mzLast) cont.push(`<a class="cont-it" href="${M}#mavzu/${encodeURIComponent(mzLast)}" style="--c:#2fbf8f"><i>${HI('<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 12h4"/>')}</i><span><small>Mavzuli test · oxirgi ochilgan</small><b id="mzlast">${esc(mzLast)}</b></span><em>→</em></a>`);
+  const sinf=[5,6,7,8,9,10,11];
+  $("#app").innerHTML = `
+  <section class="hero home">
+    <span class="badge"><i>Bepul</i> Milliy sertifikat · DTM · maktab darsliklari</span>
+    <h1>Tarixni <em>o'zing o'rgan</em></h1>
+    <p>Nimaga tayyorlanyapsiz? Yo'lingizni tanlang: har bir bo'lim bir-ikki bosishda.</p>
+  </section>
+  ${cont.length?`<section class="cont" aria-label="Davom ettirish"><h2 class="sec-h">Davom ettirish</h2><div class="cont-row">${cont.join("")}</div></section>`:""}
+  <section class="paths" aria-label="Asosiy yo'llar">
+    <a class="path p-ms" href="#variantlar">
+      <span class="pi">${HI('<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>')}</span>
+      <small>Imtihonga tayyorgarlik</small><b>Milliy sertifikat</b>
+      <span class="pd">Haqiqiy imtihon kabi: 45 topshiriq, 90 daqiqa, daraja va tahlil.</span>
+      <span class="pk"><b>${VARIANTS.length}</b> variant${done?` · <b>${done}</b> yechilgan`:""}</span><span class="go">Variantlar →</span></a>
+    <div class="path p-mz">
+      <a class="cover-link" href="${M}#mavzu" aria-label="Mavzuli testlar"></a>
+      <span class="pi">${HI('<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 12h4"/>')}</span>
+      <small>Maktab darsi</small><b>Mavzuli testlar</b>
+      <span class="pd">Darslik bob va mavzulari bo'yicha. Sinfingizni tanlang:</span>
+      <span class="sinf">${sinf.map(n=>`<a href="${M}#mavzu?sinf=${n}" aria-label="${n}-sinf">${n}</a>`).join("")}</span>
+      <span class="pk"><b>750+</b> mavzu${mzDone?` · <b>${mzDone}</b> yechilgan`:""}</span><span class="go">Darsliklar →</span></div>
+    <a class="path p-dtm" href="${M}#dtm">
+      <span class="pi">${HI('<path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/>')}</span>
+      <small>OTMga kirish</small><b>DTM testlari</b>
+      <span class="pd">BMBA namunasidagi 30 talik tarix bloklari, 3,1 ballik baholash.</span>
+      <span class="pk"><b>137</b> blok</span><span class="go">Bloklar →</span></a>
+    <a class="path p-sinf" href="${M}#jonli">
+      <span class="pi">${HI('<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>')}</span>
+      <small>O'qituvchi uchun</small><b>Sinf bilan o'yin</b>
+      <span class="pd">Jonli bellashuv: o'quvchilar telefondan PIN kod bilan qo'shiladi.</span>
+      <span class="pk">Telefon + ekran</span><span class="go">Boshlash →</span></a>
+  </section>
+  <section class="quick" aria-label="Tez mashqlar">
+    <h2 class="sec-h">Tez mashq va xaritalar <button class="lnk" id="allsec" type="button">Barcha bo'limlar →</button></h2>
+    <div class="qrow">
+      ${[["viktorina","Tezkor viktorina","10 savol, vaqtga qarshi","#f5a623",'<path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>'],
+         ["joylar","Joy nomlari xaritasi","Chegaralar yillar bo'yicha","#16c2b3",'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'],
+         ["xarita","Tarixiy xarita","Voqea qayerda bo'lgan?","#1fb58a",'<path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/>'],
+         ["xronologiya","Xronologiya","Voqealarni tartibla","#5fcf7a",'<path d="M3 12h18"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/>'],
+         ["kartochka","Kartochkalar","Yozma javoblarni yodlash","#a77bff",'<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>'],
+         ["carx","Tasodifiy g'ildirak","Darsda kimga savol?","#ef7b54",'<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/>']]
+        .map(([id,t,d,c,ic])=>`<a class="q-it" href="${M}#${id}" style="--c:${c}"><i>${HI(ic)}</i><b>${t}</b><span>${d}</span></a>`).join("")}
+      <a class="q-it" href="https://t.me/ozing_organ_bot" target="_blank" rel="noopener" style="--c:#2aa7e0"><i>${HI('<path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l12-9"/>')}</i><b>Telegram bot</b><span>Sertifikatni Telegramda oling</span></a>
+      <button class="q-it" id="askai" type="button" style="--c:#8aa4ff"><i>${HI('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>')}</i><b>AI yordamchi</b><span>Savol bering, yo'l ko'rsatadi</span></button>
+    </div>
+  </section>
+  <section class="catalog peek">
+    <div class="cat-head"><h2 class="orn">Yangi sertifikat variantlari</h2><a class="btn ghost" href="#variantlar">Hammasi (${VARIANTS.length}) →</a></div>
+    <div id="vl" class="vlist"></div>
+    <div class="peek-more"><a class="btn" href="#variantlar">Barcha ${VARIANTS.length} variantni ko'rish</a><button class="btn ghost" id="rnd">Tasodifiy variant</button></div>
+  </section>
+  ${FOOT}`;
+  // Peek: newest unsolved variants first (new variants are added at the end of the list).
+  const nw=VARIANTS.filter((v,i)=>sts[i].k!=="done").slice(-4).reverse();
+  const box=$("#vl"); box.innerHTML=(nw.length?nw:VARIANTS.slice(-4)).map(vcardHtml).join("");
+  box.querySelectorAll(".vcard").forEach(b=>b.onclick=()=>pick(b.dataset.v));
+  if(run) $("#cont").onclick=()=>pick(run.id);
+  $("#rnd").onclick=()=>{ const n2=VARIANTS.filter((v,i)=>sts[i].k==="new"), pool=n2.length?n2:VARIANTS; pick(pool[Math.floor(Math.random()*pool.length)].id); };
+  $("#allsec").onclick=()=>{ if(window.OZNAV) OZNAV.open(); };
+  $("#askai").onclick=()=>{ if(window.OZY) OZY.open(); };
+  if(mzLast) fetch("mavzu/index.json").then(r=>r.json()).then(L=>{ const t=L.find(x=>x.id===mzLast), el=$("#mzlast"); if(t&&el) el.textContent=`${t.sinf}-sinf · ${t.mavzu}`; }).catch(()=>{});
+}
+function renderCatalog(){
   const sts=VARIANTS.map(statOf), done=sts.filter(x=>x.k==="done"), best=done.length?Math.max(...done.map(x=>x.sc)):null;
   const run=VARIANTS.find((v,i)=>sts[i].k==="run");
   const cnt=k=>k==="all"?VARIANTS.length:VARIANTS.filter(v=>seriesOf(v)===k).length;
   $("#app").innerHTML = `
-  <section class="hero">
+  <nav class="crumb" aria-label="Yo'l"><a href="/">Asosiy</a><span>›</span><b>Milliy sertifikat</b></nav>
+  <section class="hero slim cat-hero">
     <span class="badge"><i>${VARIANTS.length} variant</i> Milliy sertifikat formatida</span>
-    <h1>Tarixni <em>o'zing o'rgan</em>, sertifikatni ol</h1>
+    <h1>Milliy sertifikat <em>sinovi</em></h1>
     <p>45 topshiriq, 90 daqiqa, haqiqiy imtihon kabi. Natija, daraja va har bir savol tahlili darhol chiqadi.</p>
     <div class="acts">
       ${run?`<button class="btn gold" id="cont">Davom ettirish: ${esc(run.title.replace(/\s*\(.*\)$/,""))}</button>`:""}
-      <a class="btn" href="#variantlar">Variant tanlash</a>
       <button class="btn ghost" id="rnd">Tasodifiy variant</button>
     </div>
     <div class="stats">
@@ -467,30 +543,28 @@ function renderList(){
       <div class="stat"><b>${best===null?"—":fmt(best)}</b><span>eng yaxshi ball</span></div>
     </div>
   </section>
-  <section class="bento" aria-label="Bo'limlar">
-    <a class="tile big t1" href="#variantlar"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><div><b>Sertifikat sinovi</b><span>${VARIANTS.length} ta to'liq variant: TMS, Quadro, Milliy sertifikat, TESTLIDER va boshqalar. Vaqt, javoblar varaqasi, avtomatik baholash.</span></div><span class="go">Variantlar →</span></a>
-    <a class="tile wide t7" href="/mashqlar.html#mavzu"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 12h4"/></svg></span><div><b>Mavzuli testlar</b><span>5–11-sinf darsliklari bob va mavzular bo'yicha: O‘zbekiston tarixi, Jahon tarixi, Konstitutsiya. Vaqt o'qi, xarita, moslashtirish va boshqa metodlar.</span></div><span class="go">Darsliklar →</span></a>
-    <a class="tile wide t6" href="/mashqlar.html#dtm"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg></span><div><b>DTM testlari</b><span>Oliy ta'limga kirish imtihoni (BMBA) namunasidagi 30 talik tarix bloklari, 3,1 ballik baholash va tahlil</span></div></a>
-    <a class="tile sm t2" href="/mashqlar.html#joylar"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg></span><div><b>Tarixiy xarita</b><span>Davlat chegaralari yillar kesimida, qadimgi joy nomlari</span></div></a>
-    <a class="tile sm t3" href="/mashqlar.html#viktorina"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><div><b>Tezkor viktorina</b><span>Vaqtga qarshi savollar va reyting</span></div></a>
-    <a class="tile sm t4" href="/mashqlar.html#jonli"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><b>Jonli bellashuv</b><span>Sinf bilan PIN kod orqali o'yin</span></div></a>
-    <a class="tile sm t5" href="/mashqlar.html"><span class="ti"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><b>Barcha mashqlar</b><span>G'ildirak, xronologiya, kartochkalar va boshqalar</span></div></a>
-  </section>
-  <section class="catalog" id="variantlar">
+  <section class="catalog" id="vcat">
     <div class="cat-head">
       <h2 class="orn">Variantni tanlang</h2>
       <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="vq" type="search" placeholder="Qidirish: muallif, TMS, Quadro…" aria-label="Variant qidirish" value="${esc(LF.q)}"></label>
     </div>
     <div class="chips" role="group" aria-label="Seriyalar">${SERIES.filter(([k])=>cnt(k)>0).map(([k,t])=>`<button class="chip sr-${k}" data-s="${k}" aria-pressed="${k===LF.s}">${t}<i>${cnt(k)}</i></button>`).join("")}</div>
     <div id="vl" class="vlist"></div>
-      </section>
-  <footer class="ozfoot"><b>O'zing O'rgan</b><p>Savollar mualliflari: @Onlinetarix_chi (A. Fozilov); Z. Jumanazarov, B. Hikmatov, H. Xoldorov (@Tarixdan_testlar_BH); J. Boltayev, J. Abdurashidov, Sh. Jabborov (@TESTLIDER), M. Halimov (@TARIX_TILSIMI), F. Qo‘chqorov. Daraja rasmiy Rash hisobi emas, xom ball asosida taxminiy ko'rsatiladi.</p></footer>`;
+  </section>
+  <section class="nextsec"><b>Boshqa yo'llar</b><a href="/mashqlar.html#mavzu">Mavzuli testlar →</a><a href="/mashqlar.html#dtm">DTM testlari →</a><a href="/mashqlar.html#viktorina">Tezkor viktorina →</a></section>
+  ${FOOT}`;
   drawCards();
   $("#vq").oninput=e=>{ LF.q=e.target.value; drawCards(); };
   document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{ LF.s=c.dataset.s; drawCards(); });
   if(run) $("#cont").onclick=()=>pick(run.id);
   $("#rnd").onclick=()=>{ const nw=VARIANTS.filter((v,i)=>sts[i].k==="new"), pool=nw.length?nw:VARIANTS; pick(pool[Math.floor(Math.random()*pool.length)].id); };
 }
+// Header and tab links change the hash: show home or catalogue, and leave an open variant unless its timer runs.
+window.addEventListener("hashchange",()=>{
+  if(!VARIANTS.length) return;
+  if(vid){ if(st.phase==="exam") return; vid=null; V=null; DATA=[]; st=fresh(); try{ localStorage.removeItem(SEL); }catch(e){} }
+  render(); window.scrollTo(0,0);
+});
 
 function renderStart(){
   const resume = Object.keys(st.answers).length>0;
