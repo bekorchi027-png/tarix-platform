@@ -11,7 +11,10 @@
 <meta property="og:description" content="O'zing O'rgan (Ozing Organ): kursdoshlar uchun tarix fanidan onlayn sinov testlari. 45 topshiriq, 90 daqiqa, natija darhol avtomatik hisoblanadi.">
 <meta property="og:url" content="https://ozing-organ.uz/">
 <meta property="og:locale" content="uz_UZ">
-<meta property="og:image" content="https://ozing-organ.uz/icon-192.png">
+<meta property="og:image" content="https://ozing-organ.uz/img/ulashish.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070b14">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/icon-192.png">
@@ -222,6 +225,8 @@ button,.opt,.cell,.vcard{touch-action:manipulation;-webkit-tap-highlight-color:t
 <script src="vendor/supabase-2.75.0.js"></script>
 <script src="auth.js"></script>
 <script src="nav.js?v=1"></script>
+<script src="share.js?v=1"></script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="yordamchi.js" defer></script>
 <script>
 const SB_URL = "https://nhwzwqjbwwzvqxvdbecc.supabase.co";
@@ -738,6 +743,7 @@ function renderResult(){
       </div>
     </section>
     <section class="tgcert" id="tgcert" hidden></section>
+    <div class="row sharerow">${OZSHARE.btn(`Men «O'zing O'rgan» saytida Milliy sertifikat (tarix) sinov variantini yechib, ${fmt(score)} ball oldim${lvl&&lvl!=="—"?` (${lvl} daraja)`:""}. Sen ham sinab ko'r, bepul 👇`, "/", "ms", "Natijani do'stlarga ulashish", "ghost")}</div>
     <section class="secs">${Object.entries(secs).map(([k,s])=>`
       <div class="sec"><div class="eyebrow">${k}</div>
       <div><span class="num">${fmt(s.got)}</span> / <span class="num">${fmt(s.max)}</span> ball · ${s.ok}/${s.n}</div>

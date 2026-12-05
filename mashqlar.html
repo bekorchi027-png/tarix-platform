@@ -4,6 +4,16 @@
 <meta name="description" content="O'zing O'rgan: tarixdan mashq va o'yinlar. Tasodifiy g'ildirak, tezkor viktorina, sinf bilan jonli bellashuv, tarixiy xarita, joy nomlari xaritasi, xronologiya va kartochkalar.">
 <link rel="canonical" href="https://ozing-organ.uz/mashqlar.html">
 <meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="O'zing O'rgan">
+<meta property="og:title" content="O'zing O'rgan · Tarixdan mavzuli testlar, DTM va o'yinlar">
+<meta property="og:description" content="5–11-sinf darsliklari bo'yicha mavzuli testlar, DTM bloklari, sinf bilan jonli bellashuv va tarixiy xaritalar. Bepul.">
+<meta property="og:url" content="https://ozing-organ.uz/mashqlar.html">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:image" content="https://ozing-organ.uz/img/ulashish.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -317,6 +327,9 @@ body .btn.mz-xbtn[hidden]{display:none}
 <script src="vendor/supabase-2.75.0.js"></script>
 <script src="auth.js"></script>
 <script src="nav.js?v=1"></script>
+<script src="vendor/qrcode-1.4.4.min.js"></script>
+<script src="share.js?v=1"></script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="yordamchi.js" defer></script>
 <script src="mashq-data.js"></script>
 <script src="vendor/leaflet/leaflet.js"></script>
@@ -1004,7 +1017,7 @@ function runTopic(T, Q){
     box.innerHTML = `<div class="eyebrow">Test tugadi</div><h2 style="font-size:32px">+<span class="num">${score}</span> XP</h2>${XP.badge(tot)}
       <p>${Q.length} ta savoldan <b>${right}</b> tasiga to'g'ri javob berdingiz.</p><div class="mstat">${byLv}</div>
       ${miss.length?`<h3 style="font-size:19px">Takrorlash uchun</h3><div class="tlist">${miss.map(x=>`<details><summary>${esc(x.q.q)}</summary><p>To'g'ri javob: <b>${esc(ansText(x.q))}</b></p><p class="izoh">${esc(x.q.izoh||"")}</p><p class="idx">${esc(x.q.id)}</p></details>`).join("")}</div>`:`<p class="feedback ok">Barcha savollarga to'g'ri javob berdingiz!</p>`}
-      <div class="row"><button class="btn" id="again" type="button">Yana o'ynash</button><a class="btn ghost" href="#mavzu/${esc(T.id)}">Mavzuga qaytish</a>${(() => { const L = (MAVZU||[]).filter(t => bookKey(t.id)===bookKey(T.id)), n = L[L.findIndex(t => t.id===T.id)+1]; return n ? `<a class="btn ghost" href="#mavzu/${esc(n.id)}">Keyingi mavzu →</a>` : ""; })()}</div>`;
+      <div class="row"><button class="btn" id="again" type="button">Yana o'ynash</button>${OZSHARE.btn(`«${String(T.mavzu).replace(/^\d+\s*-\s*mavzu\.\s*/i,"")}» mavzusidan ${Q.length} ta savoldan ${right} tasini topdim. Sen nechta topasan? 👇`, "/mashqlar.html#mavzu/"+T.id, "mavzu", "Do'stga chaqiriq", "ghost")}<a class="btn ghost" href="#mavzu/${esc(T.id)}">Mavzuga qaytish</a>${(() => { const L = (MAVZU||[]).filter(t => bookKey(t.id)===bookKey(T.id)), n = L[L.findIndex(t => t.id===T.id)+1]; return n ? `<a class="btn ghost" href="#mavzu/${esc(n.id)}">Keyingi mavzu →</a>` : ""; })()}</div>`;
     $("#again").onclick = () => runTopic(T, Q.map(q=>prepQ(T.items.find(it=>it.id===q.id))));
   }
   cleanup = () => clearInterval(timer);
@@ -1061,12 +1074,16 @@ function hostGame(Q, dur){
     <div class="card" style="text-align:center;justify-items:center">
       <p style="margin:0">Telefoningizda <b>${esc(location.host)}/mashqlar.html</b> sahifasini oching, «Jonli bellashuv»ni tanlang va PIN kodni kiriting:</p>
       <div class="pin">${pin}</div>
-      <p class="note">yoki havola: ${esc(url)}</p>
+      <p class="note">yoki telefon kamerasi bilan QR kodni skanerlang:</p>
+      ${OZSHARE.qr("https://ozing-organ.uz/mashqlar.html?utm_source=ulash&utm_medium=jonli#jonli/"+pin, 220)}
+      <p class="note">havola: ${esc(url)}</p>
+      <div class="ozinvite"><button class="btn ghost" id="cpl" type="button">Havoladan nusxa olish</button>${OZSHARE.btn(`Tarixdan jonli bellashuvga qo'shil! PIN: ${pin}`, "/mashqlar.html#jonli/"+pin, "jonli", "Sinf guruhiga yuborish", "ghost")}</div>
       <div class="stats"><span>O'yinchilar: <b id="pc">0</b></span><span>Savollar: <b>${Q.length}</b></span><span>Vaqt: <b>${dur}</b> s</span></div>
       <div class="chips" id="pl"></div>
       <button class="btn big" id="go" type="button" disabled>Boshlash</button>
     </div>`;
     $("#go").onclick = () => next();
+    if($("#cpl")) $("#cpl").onclick = e => OZSHARE.copy(url, e.currentTarget);
     $("#quit").onclick = () => { location.hash = "jonli"; };
     paintPlayers();
   }
@@ -1120,7 +1137,7 @@ function hostGame(Q, dur){
     phase = "end"; const R = ranked();
     send("end", {top:R.slice(0,3).map(r=>({name:r.name, score:r.score})), res:Object.fromEntries(R.map((r,k)=>[r.id,{rank:k+1, score:r.score}])), n:R.length});
     const pod = [R[1],R[0],R[2]];
-    $("#app").innerHTML = `<div class="head"><h1>G'oliblar</h1><span class="sp"></span><a class="btn" href="#jonli/host">Yangi o'yin</a>${back}</div>
+    $("#app").innerHTML = `<div class="head"><h1>G'oliblar</h1><span class="sp"></span><a class="btn" href="#jonli/host">Yangi o'yin</a>${R[0]?OZSHARE.btn(`Darsda tarixdan jonli bellashuv o'tkazdik: ${R.length} o'quvchi, ${Q.length} savol. G'olib: ${R[0].name} 🏆 Sinfingiz bilan siz ham o'ynab ko'ring, bepul 👇`, "/mashqlar.html#jonli", "jonli-g", "Natijani ulashish", "ghost"):""}${back}</div>
     <div class="card"><div class="podium">${pod.map((r,k)=>r?`<div style="min-height:${[150,200,120][k]}px"><span class="num" style="font-size:28px">${[2,1,3][k]}</span><b>${esc(r.name)}</b><span class="num">${r.score}</span></div>`:"<span></span>").join("")}</div>
     <ol class="board">${R.map((r,k)=>`<li><span class="p">${k+1}</span><span>${esc(r.name)}</span><b class="num">${r.score}</b></li>`).join("")}</ol></div>`;
   }
@@ -1186,7 +1203,7 @@ function playerJoin(pin, name){
     const r = p.res[id] || {};
     $("#app").innerHTML = `<div class="card" style="text-align:center;justify-items:center"><div class="eyebrow">O'yin tugadi</div>
       <h2 style="font-size:34px">${r.rank?`${r.rank}-o'rin`:"Rahmat!"}</h2><p>Ballingiz: <b class="num">${r.score||0}</b> (${p.n} o'yinchi)</p>
-      <ol class="board" style="width:100%;max-width:420px;text-align:left">${p.top.map((t,k)=>`<li><span class="p">${k+1}</span><span>${esc(t.name)}</span><b class="num">${t.score}</b></li>`).join("")}</ol><div id="sv"></div>${back}</div>`;
+      <ol class="board" style="width:100%;max-width:420px;text-align:left">${p.top.map((t,k)=>`<li><span class="p">${k+1}</span><span>${esc(t.name)}</span><b class="num">${t.score}</b></li>`).join("")}</ol><div id="sv"></div><div class="row" style="justify-content:center">${r.rank?OZSHARE.btn(`Sinfimizdagi tarix bellashuvida ${p.n} o'yinchidan ${r.rank}-o'rinni oldim! 🏆`, "/mashqlar.html#jonli", "jonli-o", "Ulashish", "ghost"):""}${back}</div></div>`;
     if(r.score) saveScore("jonli", r.score, 0, 0, $("#sv"));
   });
   ch.subscribe(async s => {
@@ -1397,7 +1414,7 @@ function dtmRun(id){
     if(id!=="tasodifiy"){ const b = store.get("oz-dtm-best", {}); if(b[id]==null || ball>b[id]){ b[id] = ball; store.set("oz-dtm-best", b); } }
     box.innerHTML = `<div class="eyebrow">Blok yakunlandi</div><h2 style="font-size:32px"><span class="num">${fmt1(ball)}</span> ball <span class="note" style="font-size:18px">/ ${fmt1(max)}</span></h2>
       <p>${N} ta savoldan <b>${right}</b> tasiga to'g'ri javob berdingiz (${Math.round(100*right/N)}%).</p>
-      <div class="row"><button class="btn" id="again" type="button">Qayta yechish</button><a class="btn ghost" href="#dtm">Boshqa variant</a></div>
+      <div class="row"><button class="btn" id="again" type="button">Qayta yechish</button>${OZSHARE.btn(`DTM tarix blokidan ${fmt1(ball)} / ${fmt1(max)} ball oldim (${right}/${N}). Sen ham sinab ko'r, bepul 👇`, "/mashqlar.html#dtm"+(id!=="tasodifiy"?"/"+id:""), "dtm", "Natijani ulashish", "ghost")}<a class="btn ghost" href="#dtm">Boshqa variant</a></div>
       <h3 style="font-size:20px;margin-top:10px">Tahlil</h3>
       <div class="qnav">${Q.map((q,i)=>`<button type="button" data-i="${i}" class="${A[i]===q.ans?"ok":"bad"}">${i+1}</button>`).join("")}</div>
       <div class="review">${Q.map((q,i)=>`<div id="rv${i}">${qHtml(q,{top:`<div class="eyebrow">${i+1}-savol · ${A[i]===q.ans?"to'g'ri":A[i]<0?"belgilanmagan":"noto'g'ri"}</div>`})}</div>`).join("")}</div>`;
