@@ -306,6 +306,9 @@ textarea{resize:vertical;min-height:180px;line-height:1.5}
 @media (prefers-reduced-motion:reduce){.flash .in{transition:none}.tile{transition:none}}
 @media (max-width:600px){.wrap{padding:12px 12px 32px}.card{padding:16px}.hub{grid-template-columns:1fr 1fr;gap:8px}.mode{padding:12px}.mode b{font-size:17px}.mode span{font-size:12.5px}.mode .ic{width:36px;height:36px}}
 @media (max-width:360px){.hub{grid-template-columns:1fr}}
+body .btn.mz-xbtn{background:linear-gradient(135deg,#12b5a6 0%,#3f8fe8 100%);display:inline-flex;gap:8px;align-items:center;text-decoration:none;margin-right:8px;box-shadow:0 10px 24px -10px rgba(22,194,179,.7)}
+body .btn.mz-xbtn small{background:rgba(255,255,255,.22);border-radius:999px;padding:2px 8px;font-size:12.5px}
+body .btn.mz-xbtn[hidden]{display:none}
 </style>
 <link rel="stylesheet" href="dizayn.css?v=4">
 <script src="dizayn.js?v=3" defer></script>
@@ -319,6 +322,7 @@ textarea{resize:vertical;min-height:180px;line-height:1.5}
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="joy-data.js"></script>
 <script src="xarita-davlatlar.js"></script>
+<script src="davr.js"></script>
 <script src="chegara/nomlar.js"></script>
 <script src="hukmdorlar.js"></script>
 <script src="joylar.js"></script>
@@ -946,7 +950,7 @@ async function mavzuTopic(id){
   const prv = sameB[ix-1], nxt = sameB[ix+1], bp = bobParts(T);
   store.set("oz-mavzu-oxirgi", T.id);
   $("#app").innerHTML = `<nav class="mz-crumb"><a href="#mavzu">Mavzuli testlar</a><span>›</span><a href="#mavzu/${esc(bk)}">${esc(bkT)}</a><span>›</span><b>${esc(bp.lab)}</b></nav>
-  <div class="head"><div><div class="eyebrow">${esc(bp.lab)} · ${esc(bp.nom)}</div><h1>${esc(T.mavzu)}</h1></div><span class="sp"></span><a class="btn ghost" href="#mavzu/${esc(bk)}">← Darslik</a></div>
+  <div class="head"><div><div class="eyebrow">${esc(bp.lab)} · ${esc(bp.nom)}</div><h1>${esc(T.mavzu)}</h1></div><span class="sp"></span><a class="btn mz-xbtn" id="mzmap" href="#joylar" hidden></a><a class="btn ghost" href="#mavzu/${esc(bk)}">← Darslik</a></div>
   <div class="mz-pn">${prv?`<a class="btn ghost" href="#mavzu/${esc(prv.id)}" title="${esc(prv.mavzu)}">← Oldingi mavzu</a>`:"<span></span>"}<span class="note num">${ix+1} / ${sameB.length}</span>${nxt?`<a class="btn ghost" href="#mavzu/${esc(nxt.id)}" title="${esc(nxt.mavzu)}">Keyingi mavzu →</a>`:"<span></span>"}</div>
   <div class="hub" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
     <div class="card" id="vk" style="align-content:start">
@@ -963,6 +967,8 @@ async function mavzuTopic(id){
   </div>`;
   const byLv = L => [...L].sort((a,b)=>(a.daraja||0)-(b.daraja||0));
   const pick = () => { const v = $("#mn").value; return byLv(v==="all" ? T.items : shuffle(T.items).slice(0, +v)).map(prepQ); };
+  // "Shu davr xaritasi": opens the borders map at the topic's year (rule-based, davr.js; no AI).
+  if(window.OZDAVR) OZDAVR.forTopic(T).then(r => { const b = $("#mzmap"); if(!r || !b) return; b.href = "#joylar?yil=" + r.yil + (r.davlat ? "&davlat=" + r.davlat : ""); b.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg> Shu davr xaritasi <small class="num">${OZDAVR.yilTxt(r.yil)}</small>`; b.title = (r.nom ? r.nom + ", " : "") + OZDAVR.yilTxt(r.yil) + "-yil xaritasi"; b.hidden = false; });
   $("#solo").onclick = () => runTopic(T, pick());
   $("#live").onclick = async () => { await OZ.ready; if(!OZ.client){ alert("Jonli o'yin uchun internet aloqasi kerak."); return; } hostGame(pick(), 20); };
 }

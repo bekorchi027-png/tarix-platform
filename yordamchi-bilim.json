@@ -113,5 +113,57 @@
    "kalit": "kartochka yodlash takrorlash yozma savol flashcard",
    "tavsif": "Yozma topshiriqlardan (36-45) kartochkalar. Javobni avval o'zingiz o'ylaysiz, keyin kartochkani bosib ag'darasiz va 'Bildim' yoki 'Bilmasdim' deb belgilaysiz."
   }
+ ],
+ "savollar": [
+  {
+   "q": "Testni qanday boshlayman?",
+   "a": "Milliy sertifikat bo'limida variantni tanlang, ismingizni yozing va «Testni boshlash»ni bosing. 45 topshiriq, 90 daqiqa. Javoblar avtomatik saqlanadi, sahifani yopsangiz keyin davom ettirasiz.",
+   "url": "/#variantlar"
+  },
+  {
+   "q": "Jonli o'yinga qanday qo'shilaman?",
+   "a": "«Jonli bellashuv»ni oching va o'qituvchi ekranda ko'rsatgan PIN kodni yozing, keyin ismingizni kiriting. Savollar o'qituvchi ekranida, javobni telefoningizdan bosasiz.",
+   "url": "/mashqlar.html#jonli"
+  },
+  {
+   "q": "O'qituvchi sinf uchun o'yinni qanday yaratadi?",
+   "a": "Mavzuli testlardan mavzuni oching va «Sinf bilan (PIN)»ni bosing yoki «Jonli o'yin yaratish»dan variantni tanlang. Ekranda PIN chiqadi, o'quvchilar shu PIN bilan qo'shiladi.",
+   "url": "/mashqlar.html#jonli/host"
+  },
+  {
+   "q": "Biror davr xaritasini qanday ochaman?",
+   "a": "Yo'lko'rsatgichda «Davr xaritasi»ni bosing va davrni tanlang. Mavzuli test sahifasida esa «Shu davr xaritasi» tugmasi bor: u mavzu yilidagi davlat chegaralarini ochadi.",
+   "url": "/mashqlar.html#joylar"
+  },
+  {
+   "q": "Ma'lum yilda kim hukmronlik qilgan?",
+   "a": "Yo'lko'rsatgichdagi «Yil bo'yicha» tugmasida yilni yozing: o'sha yili mavjud davlatlar va hukmdorlari chiqadi. Xaritada ham yil tanlansa, hukmdorlar yon panelda ko'rinadi.",
+   "url": "/mashqlar.html#joylar"
+  },
+  {
+   "q": "Natijam va darajam qanday hisoblanadi?",
+   "a": "Test tugagach xom ball (100 dan) va taxminiy daraja (A+ dan C gacha) chiqadi. Bu rasmiy Rash hisobi emas, xom ball asosida taxminiy baho. Pastda har bir topshiriq tahlili bor.",
+   "url": "/#variantlar"
+  },
+  {
+   "q": "Ro'yxatdan o'tish shartmi?",
+   "a": "Yo'q, sayt hisobsiz ham ishlaydi. Ro'yxatdan o'tsangiz natijalaringiz kabinetda saqlanadi va reytingga chiqasiz. Email shart emas: ism, login va parol yetarli.",
+   "url": "/?oyna=royxat"
+  },
+  {
+   "q": "Sertifikatni Telegramda qanday olaman?",
+   "a": "Test natijasi sahifasidagi Telegram tugmasini bosing yoki @ozing_organ_bot botini oching.",
+   "url": "https://t.me/ozing_organ_bot"
+  },
+  {
+   "q": "Mavzuli testlar qaysi sinflar uchun?",
+   "a": "5–11-sinf tarix darsliklari (yangi va eski nashrlar) bob va mavzularga bo'lingan. Sinfingizni tanlang, kitobni oching va mavzuni yeching.",
+   "url": "/mashqlar.html#mavzu"
+  },
+  {
+   "q": "DTM testlari qanday?",
+   "a": "BMBA namunasidagi 30 talik bloklar, tarix fanidan. Har birini alohida yechish mumkin.",
+   "url": "/mashqlar.html#dtm"
+  }
  ]
 }

@@ -16,7 +16,7 @@
     jonli: I('<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>'),
     carx: I('<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>'),
     bot: I('<path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l12-9"/>'),
-    ai: I('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>'),
+    ai: I('<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'),
     kabinet: I('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>')
   };
   const M = "/mashqlar.html";
@@ -36,7 +36,7 @@
       ["carx", "Tasodifiy g'ildirak", "Darsda kimga savol tushadi", M+"#carx", "#ef7b54"]]],
     ["Takrorlash va yordam", [
       ["kartochka", "Kartochkalar", "Savol-javob kartochkalari", M+"#kartochka", "#a77bff"],
-      ["ai", "AI yordamchi", "Savol bering, sayt bo'ylab yo'l ko'rsatadi", "#ai", "#8aa4ff"],
+      ["ai", "Yo'lko'rsatgich", "Tugmalar bilan bo'lim, davr xaritasi, hukmdor", "#ai", "#8aa4ff"],
       ["bot", "Telegram bot", "Sertifikatingizni Telegramda oling", "https://t.me/ozing_organ_bot", "#2aa7e0"],
       ["kabinet", "Kabinet", "Natijalar, ballar va reyting", "#kabinet", "#97a3bb"]]]
   ];
