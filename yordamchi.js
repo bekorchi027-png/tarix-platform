@@ -131,7 +131,7 @@
 
   function sTest(){
     add(`<h3>Qaysi testni yechasiz?</h3>`);
-    add(`<div class="list">${item("#6d7dff","Milliy sertifikat","66 ta to'liq variant · 45 topshiriq · 90 daqiqa","Variantlar →","/#variantlar")}
+    add(`<div class="list">${item("#6d7dff","Milliy sertifikat","61 ta to'liq variant · 45 topshiriq · 90 daqiqa","Variantlar →","/#variantlar")}
       ${item("#3fa2e8","DTM testlari","BMBA namunasidagi 30 talik bloklar","Ochish →",M+"#dtm")}
       ${item("#f5a623","Tezkor viktorina","Vaqtga qarshi savollar, haftalik reyting","Boshlash →",M+"#viktorina")}</div>`);
     add(`<div><h3>Mavzuli testlar: sinfingiz</h3><p class="mut">Darslik bob va mavzulari bo'yicha</p></div>`);
