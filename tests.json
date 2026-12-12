@@ -143,5 +143,6 @@
 {"id": "oz-81", "title": "147-variant (O‘zing O‘rgan 81, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-81.json"},
 {"id": "oz-82", "title": "148-variant (O‘zing O‘rgan 82, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-82.json"},
 {"id": "oz-83", "title": "149-variant (O‘zing O‘rgan 83, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-83.json"},
-{"id": "oz-84", "title": "150-variant (O‘zing O‘rgan 84, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-84.json"}
+{"id": "oz-84", "title": "150-variant (O‘zing O‘rgan 84, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-84.json"},
+{"id": "oz-85", "title": "151-variant (O‘zing O‘rgan 85, mustaqil variant)", "src": "O‘zing O‘rgan (mustaqil tuzilgan, darsliklar asosida)", "key": "muallif kaliti", "file": "tests/oz-85.json"}
 ]
