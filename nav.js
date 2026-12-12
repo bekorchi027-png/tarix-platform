@@ -23,7 +23,7 @@
   // Every section of the site, grouped the way a student looks for them.
   const GROUPS = [
     ["Testlar", [
-      ["ms", "Milliy sertifikat", "147 ta to'liq variant, 90 daqiqa", "/#variantlar", "#6d7dff"],
+      ["ms", "Milliy sertifikat", "148 ta to'liq variant, 90 daqiqa", "/#variantlar", "#6d7dff"],
       ["mavzu", "Mavzuli testlar", "5–11-sinf darsliklari, bob va mavzular", M+"#mavzu", "#2fbf8f"],
       ["dtm", "DTM testlari", "BMBA namunasidagi 30 talik bloklar", M+"#dtm", "#3fa2e8"],
       ["viktorina", "Tezkor viktorina", "Vaqtga qarshi savollar, reyting", M+"#viktorina", "#f5a623"]]],
