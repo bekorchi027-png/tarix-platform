@@ -297,6 +297,8 @@ textarea{resize:vertical;min-height:180px;line-height:1.5}
 .dtm-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .dtm-list a{display:grid;gap:6px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink);text-decoration:none}
 .dtm-list a:hover{border-color:var(--accent)}
+.dtm-list.mini{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}.dtm-list.mini a{padding:12px}
+.dtm-tabs{margin:0 0 14px}
 .dtm-list b{font-size:17px}.dtm-list small{color:var(--muted);font-size:13px}
 .qnav{display:flex;flex-wrap:wrap;gap:6px}
 .qnav button{width:38px;height:38px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;font:600 14px var(--mono);cursor:pointer}
@@ -370,9 +372,12 @@ async function bank(){
   let dtm = [];
   try{
     const di = await (await fetch("dtm/index.json",{cache:"no-cache"})).json();
-    dtm = await Promise.all(di.map(v => fetch(v.file,{cache:"no-cache"}).then(r=>r.json()).then(d=>({...v, items:d.items})).catch(()=>({...v, items:[]}))));
+    // several variants can share one bundle file ({variants:{id:[items]}}), so each file is fetched once
+    const FILES = {};
+    [...new Set(di.map(v=>v.file))].forEach(f => FILES[f] = fetch(f,{cache:"no-cache"}).then(r=>r.json()).catch(()=>({items:[]})));
+    dtm = await Promise.all(di.map(v => FILES[v.file].then(d=>({...v, blok:v.blok||"mutaxassislik", items:(d.variants ? d.variants[v.id] : d.items) || []}))));
     dtm.forEach(v => v.items.forEach(it => {
-      if(it.opts && it.opts.length===4 && LET.includes(it.ans)) closed.push({vid:"dtm:"+v.id, vtitle:"DTM · "+v.title, src:(v.from?v.from+" · ":"")+v.src, self:!!v.self, n:it.n, q:it.q, extra:it.extra||"", img:it.img||"", opts:it.opts, ans:LET.indexOf(it.ans), section:"DTM"});
+      if(it.opts && it.opts.length===4 && LET.includes(it.ans)) closed.push({vid:"dtm:"+v.id, blok:v.blok, vtitle:"DTM · "+(v.own?(v.blok==="majburiy"?"majburiy blok, ":"mutaxassislik bloki, "):"")+v.title, src:(v.from?v.from+" · ":"")+v.src, self:!!v.self, n:it.n, q:it.q, bo:it.bo||"", extra:it.extra||"", img:it.img||"", opts:it.opts, ans:LET.indexOf(it.ans), section:"DTM"});
     }));
   }catch(e){ console.warn("DTM bazasi yuklanmadi", e); }
   BANK = {variants:list, closed, open, dtm};
@@ -382,6 +387,8 @@ function pickQuestions(n, opt={}){
   let pool = BANK.closed;
   if(opt.vid==="ms") pool = pool.filter(q=>!q.vid.startsWith("dtm:"));
   else if(opt.vid==="dtm") pool = pool.filter(q=>q.vid.startsWith("dtm:"));
+  else if(opt.vid==="dtm-m") pool = pool.filter(q=>q.vid.startsWith("dtm:") && q.blok==="majburiy");
+  else if(opt.vid==="dtm-s") pool = pool.filter(q=>q.vid.startsWith("dtm:") && q.blok!=="majburiy");
   else if(opt.vid && opt.vid!=="all") pool = pool.filter(q=>q.vid===opt.vid);
   if(opt.pics==="img") pool = pool.filter(q=>q.img);
   if(opt.pics==="noimg") pool = pool.filter(q=>!q.img);
@@ -392,7 +399,7 @@ function variantSelect(id, withAll=true){
   const dn = BANK.closed.filter(q=>q.vid.startsWith("dtm:")).length;
   return `<select id="${id}">${withAll?`<option value="all">Hammasi aralash (Milliy sertifikat + DTM)</option><option value="ms">Milliy sertifikat variantlaridan</option>${dn?`<option value="dtm">DTM testlaridan (${dn} ta savol)</option>`:""}`:""}
     <optgroup label="Milliy sertifikat">${BANK.variants.map(v=>`<option value="${v.id}">${esc(v.title)}</option>`).join("")}</optgroup>
-    ${BANK.dtm.length?`<optgroup label="DTM (BMBA)">${BANK.dtm.map(v=>`<option value="dtm:${v.id}">${esc(v.title)}</option>`).join("")}</optgroup>`:""}</select>`;
+    ${[["DTM majburiy blok (O'zing O'rgan)",v=>v.own&&v.blok==="majburiy"],["DTM mutaxassislik bloki (O'zing O'rgan)",v=>v.own&&v.blok!=="majburiy"],["DTM (boshqa mualliflar)",v=>!v.own]].map(([lab,f])=>{ const L=BANK.dtm.filter(f); return L.length?`<optgroup label="${lab}">${L.map(v=>`<option value="dtm:${v.id}">${esc(v.own?v.title:(v.from||v.title))}</option>`).join("")}</optgroup>`:""; }).join("")}</select>`;
 }
 function qHtml(q, opts={}){
   return `<div class="qbox">
@@ -422,7 +429,7 @@ const ICON = {
 const MODES = [
   ["ms","Milliy sertifikat","300 ta to'liq variant: 45 topshiriq, 90 daqiqa, haqiqiy imtihon kabi. Daraja, tahlil va Telegram orqali sertifikat.","Yakka"],
   ["mavzu","Mavzuli testlar","Darslik mavzulari bo'yicha Kahoot uslubidagi testlar: vaqt o'qi, ketma-ketlik, moslashtirish, manba, xarita, noto'g'ri fikr, yozma javob va boshqa metodlar. Yakka yoki sinf bilan.","Yakka · Sinf bilan"],
-  ["dtm","DTM testlari","BMBA namunasidagi 30 talik bloklar: 3,1 ballik savollar, vaqt va tahlil bilan. Variant tanlang yoki tasodifiy blok yeching.","Yakka"],
+  ["dtm","DTM testlari","Majburiy blok (O'zbekiston tarixi, 10 savol) va mutaxassislik bloki (30 savol): vaqt, ball va tahlil bilan. Variant tanlang yoki tasodifiy blok yeching.","Yakka"],
   ["carx","Tasodifiy g'ildirak","O'quvchilar ismini kiriting, g'ildirak aylanib kimdadir to'xtaydi. Xohlasangiz, unga tasodifiy savol chiqadi.","Darsda"],
   ["viktorina","Tezkor viktorina","Vaqtga qarshi 10–20 savol. Tez va to'g'ri javob ko'proq ball beradi, haftalik reyting bor.","Yakka"],
   ["jonli","Jonli bellashuv","O'qituvchi savollarni ekranga chiqaradi, o'quvchilar telefondan PIN kod bilan qo'shilib javob beradi.","Sinf bilan"],
@@ -1365,42 +1372,62 @@ async function viewKartochka(){
   }
 }
 
-// ---------- DTM (BMBA) blocks: 30 questions × 3.1 points, about 2 minutes per question ----------
-const DTM_PT = 3.1, DTM_SEC = 120;
+// ---------- DTM blocks: compulsory (O'zbekiston tarixi, 10 × 1,1 ball) and specialty (Tarix, 30 × 3,1 ball); about 2 minutes per question ----------
+const DTM_SEC = 120;
+const DTM_BLOK = {
+  majburiy: {name:"Majburiy blok", sub:"O'zbekiston tarixi", n:10, pt:1.1, rnd:"tasodifiy-m", pick:"dtm-m"},
+  mutaxassislik: {name:"Mutaxassislik bloki", sub:"Tarix: jahon va O'zbekiston tarixi", n:30, pt:3.1, rnd:"tasodifiy", pick:"dtm-s"}
+};
 const fmt1 = x => String(Math.round(x*10)/10).replace(".", ",");
 async function viewDtm(arg){
   await bank();
   if(!BANK.dtm.length){ $("#app").innerHTML = `<div class="card"><h2>DTM testlari yuklanmadi</h2><p>Sahifani yangilab ko'ring.</p>${back}</div>`; return; }
-  if(arg) return dtmRun(arg);
-  const best = store.get("oz-dtm-best", {}), total = BANK.closed.filter(q=>q.vid.startsWith("dtm:")).length;
+  if(arg && !DTM_BLOK[arg]) return dtmRun(arg);
+  const tab = arg || store.get("oz-dtm-tab", "majburiy"); store.set("oz-dtm-tab", tab);
+  const B = DTM_BLOK[tab], best = store.get("oz-dtm-best", {});
+  const mine = BANK.dtm.filter(v => v.blok===tab && v.own), other = BANK.dtm.filter(v => v.blok===tab && !v.own);
+  const total = BANK.closed.filter(q => q.vid.startsWith("dtm:") && (q.blok||"mutaxassislik")===tab).length;
+  const card = v => `<a href="#dtm/${v.id}"><b>${esc(v.own ? v.title : (v.from||v.title))}</b>${v.own?"":`<small>${esc(v.src)}</small>`}${best[v.id]!=null?`<small>Eng yaxshi natijangiz: <b>${fmt1(best[v.id])}</b> ball</small>`:""}</a>`;
   $("#app").innerHTML = `<div class="head"><h1>DTM testlari</h1><span class="sp"></span>${back}</div>
+  <div class="row dtm-tabs">${Object.entries(DTM_BLOK).map(([k,b])=>`<a class="btn ${k===tab?"":"ghost"}" href="#dtm/${k}" style="text-decoration:none">${b.name}</a>`).join("")}</div>
   <div class="card">
-    <p>Oliy ta'limga kirish imtihoni (BMBA) namunasidagi tarix bloklari. Har bir savol <b>3,1 ball</b>, 30 talik blok uchun eng yuqori ball <b>93</b>. Har savolga taxminan 2 daqiqa vaqt beriladi. Javobni o'zgartirish va savollar orasida o'tish mumkin, yakunlagach har bir savol tahlili chiqadi.</p>
-    <div class="row"><a class="btn big" href="#dtm/tasodifiy" style="text-decoration:none;display:grid;place-items:center">Tasodifiy 30 savollik blok</a></div>
-    <p class="note">Bazada hozircha ${total} ta DTM savoli bor. Bu savollar Tezkor viktorina, Jonli bellashuv va G'ildirakda ham «Manba» ro'yxatidan tanlanadi.</p>
+    <h2 style="margin-top:0">${B.name}: ${B.sub}</h2>
+    <p>${tab==="majburiy"
+      ? `Oliy ta'limga kirish imtihonidagi majburiy fanlar blokining tarix qismi namunasida: <b>10 ta savol</b>, har biri <b>1,1 ball</b>, eng yuqori ball <b>11</b>. Savollar 7–11-sinf O'zbekiston tarixi darsliklaridan.`
+      : `Tarix fani mutaxassislik bloki namunasida: <b>30 ta savol</b>, har biri <b>3,1 ball</b>, eng yuqori ball <b>93</b>. Tarix ikkinchi fan bo'lsa, savol 2,1 balldan hisoblanadi (eng yuqori 63). O'zing O'rgan variantlarida 1–15-savollar jahon tarixi, 16–30-savollar O'zbekiston tarixi.`}
+      Har savolga taxminan 2 daqiqa vaqt beriladi. Javobni o'zgartirish va savollar orasida o'tish mumkin, yakunlagach har bir savol tahlili chiqadi.</p>
+    <div class="row"><a class="btn big" href="#dtm/${B.rnd}" style="text-decoration:none;display:grid;place-items:center">Tasodifiy ${B.n} savollik blok</a></div>
+    <p class="note">Bu bo'limda ${total} ta savol bor. DTM savollari Tezkor viktorina, Jonli bellashuv va G'ildirakda ham «Manba» ro'yxatidan tanlanadi.</p>
   </div>
-  <h2 style="font-size:22px;margin:22px 0 10px">Variantlar</h2>
-  <div class="dtm-list">${BANK.dtm.map(v=>`<a href="#dtm/${v.id}"><b>${esc(v.title)}</b><small>${v.n} ta savol · 3,1 balldan</small>${best[v.id]!=null?`<small>Eng yaxshi natijangiz: <b>${fmt1(best[v.id])}</b> ball</small>`:""}</a>`).join("")}</div>`;
+  ${mine.length?`<h2 style="font-size:22px;margin:22px 0 10px">O'zing O'rgan variantlari <span class="note" style="font-size:15px">(${mine.length} ta, bob testlari asosida)</span></h2>
+  <div class="dtm-list mini">${mine.map(card).join("")}</div>`:""}
+  ${other.length?`<h2 style="font-size:22px;margin:22px 0 10px">Boshqa mualliflar to'plamlari <span class="note" style="font-size:15px">(${other.length} ta)</span></h2>
+  <div class="dtm-list">${other.map(card).join("")}</div>`:""}`;
 }
 function dtmRun(id){
-  let Q, title, srcNote = "";
-  if(id==="tasodifiy"){ Q = pickQuestions(30, {vid:"dtm"}); title = "Tasodifiy DTM bloki"; }
+  let Q, title, srcNote = "", blok = "mutaxassislik";
+  const R = Object.entries(DTM_BLOK).find(([k,b]) => b.rnd===id);
+  if(R){ blok = R[0]; Q = pickQuestions(R[1].n, {vid:R[1].pick}); title = `Tasodifiy DTM bloki (${R[1].name.toLowerCase()})`; }
   else {
     const v = BANK.dtm.find(x=>x.id===id);
     if(!v){ location.hash = "#dtm"; return; }
-    Q = BANK.closed.filter(q=>q.vid==="dtm:"+id).sort((a,b)=>a.n-b.n); title = v.title;
+    blok = v.blok || "mutaxassislik";
+    Q = BANK.closed.filter(q=>q.vid==="dtm:"+id).sort((a,b)=>a.n-b.n);
+    title = v.own ? `${DTM_BLOK[blok].name}, ${v.title}` : (v.from || v.title);
     srcNote = `<p class="note" style="margin:-6px 0 12px">Manba: ${esc(v.from?v.from+" · ":"")}${esc(v.src)}${v.self?`. Muallif kaliti berilmagan, javoblarni O'zing O'rgan yechib chiqqan.`:""}</p>`;
   }
+  const PT = DTM_BLOK[blok].pt, isRnd = !!R;
   const N = Q.length, A = Array(N).fill(-1), end = Date.now() + N*DTM_SEC*1000;
   let cur = 0, timer = 0, done = false;
-  $("#app").innerHTML = `<div class="head"><h1>${esc(title)}</h1><span class="sp"></span><a class="btn ghost" href="#dtm">← DTM testlari</a></div>${srcNote}<div class="card" id="dx"></div>`;
+  $("#app").innerHTML = `<div class="head"><h1>${esc(title)}</h1><span class="sp"></span><a class="btn ghost" href="#dtm/${blok}">← DTM testlari</a></div>${srcNote}<div class="card" id="dx"></div>`;
   const box = $("#dx");
+  const bo = q => q.bo ? `<div class="eyebrow">${esc(q.bo)}</div>` : "";
   const clock = () => { const left = Math.max(0, end-Date.now()), m = Math.floor(left/60000), s = Math.floor(left/1000)%60; return `${m}:${String(s).padStart(2,"0")}`; };
   function show(){
     const q = Q[cur];
     box.innerHTML = `<div class="stats"><span>Savol <b>${cur+1}</b>/${N}</span><span>Belgilangan <b>${A.filter(x=>x>=0).length}</b></span><span>Qolgan vaqt <b class="timer" id="tm">${clock()}</b></span></div>
       <div class="qnav">${Q.map((_,i)=>`<button type="button" data-i="${i}" class="${A[i]>=0?"on":""} ${i===cur?"cur":""}">${i+1}</button>`).join("")}</div>
-      ${qHtml(q)}
+      ${qHtml(q,{top:bo(q)})}
       <div class="row"><button class="btn ghost" id="pv" type="button" ${cur?"":"disabled"}>← Oldingi</button><span style="flex:1"></span>${cur+1<N?`<button class="btn ghost" id="nx" type="button">Keyingi →</button>`:""}<button class="btn" id="fin" type="button">Yakunlash</button></div>`;
     $$("#dx .tile").forEach((t,k)=>{ if(k===A[cur]) t.classList.add("mine"); t.onclick = () => { A[cur] = k; if(cur+1<N) cur++; show(); }; });
     $$("#dx .qnav button").forEach(b => b.onclick = () => { cur = +b.dataset.i; show(); });
@@ -1410,20 +1437,21 @@ function dtmRun(id){
   }
   function finish(){
     if(done) return; done = true; clearInterval(timer);
-    const right = Q.filter((q,i)=>A[i]===q.ans).length, ball = right*DTM_PT, max = N*DTM_PT;
-    if(id!=="tasodifiy"){ const b = store.get("oz-dtm-best", {}); if(b[id]==null || ball>b[id]){ b[id] = ball; store.set("oz-dtm-best", b); } }
+    const right = Q.filter((q,i)=>A[i]===q.ans).length, ball = right*PT, max = N*PT;
+    if(!isRnd){ const b = store.get("oz-dtm-best", {}); if(b[id]==null || ball>b[id]){ b[id] = ball; store.set("oz-dtm-best", b); } }
+    const bname = DTM_BLOK[blok].name.toLowerCase();
     box.innerHTML = `<div class="eyebrow">Blok yakunlandi</div><h2 style="font-size:32px"><span class="num">${fmt1(ball)}</span> ball <span class="note" style="font-size:18px">/ ${fmt1(max)}</span></h2>
       <p>${N} ta savoldan <b>${right}</b> tasiga to'g'ri javob berdingiz (${Math.round(100*right/N)}%).</p>
-      <div class="row"><button class="btn" id="again" type="button">Qayta yechish</button>${OZSHARE.btn(`DTM tarix blokidan ${fmt1(ball)} / ${fmt1(max)} ball oldim (${right}/${N}). Sen ham sinab ko'r, bepul 👇`, "/mashqlar.html#dtm"+(id!=="tasodifiy"?"/"+id:""), "dtm", "Natijani ulashish", "ghost")}<a class="btn ghost" href="#dtm">Boshqa variant</a></div>
+      <div class="row"><button class="btn" id="again" type="button">Qayta yechish</button>${OZSHARE.btn(`DTM tarix ${bname}dan ${fmt1(ball)} / ${fmt1(max)} ball oldim (${right}/${N}). Sen ham sinab ko'r, bepul 👇`, "/mashqlar.html#dtm/"+id, "dtm", "Natijani ulashish", "ghost")}<a class="btn ghost" href="#dtm/${blok}">Boshqa variant</a></div>
       <h3 style="font-size:20px;margin-top:10px">Tahlil</h3>
       <div class="qnav">${Q.map((q,i)=>`<button type="button" data-i="${i}" class="${A[i]===q.ans?"ok":"bad"}">${i+1}</button>`).join("")}</div>
-      <div class="review">${Q.map((q,i)=>`<div id="rv${i}">${qHtml(q,{top:`<div class="eyebrow">${i+1}-savol · ${A[i]===q.ans?"to'g'ri":A[i]<0?"belgilanmagan":"noto'g'ri"}</div>`})}</div>`).join("")}</div>`;
+      <div class="review">${Q.map((q,i)=>`<div id="rv${i}">${qHtml(q,{top:`<div class="eyebrow">${i+1}-savol${q.bo?" · "+esc(q.bo):""} · ${A[i]===q.ans?"to'g'ri":A[i]<0?"belgilanmagan":"noto'g'ri"}</div>`})}</div>`).join("")}</div>`;
     Q.forEach((q,i)=>$$(`#rv${i} .tile`).forEach((t,k)=>{ t.disabled = true; t.classList.toggle("right", k===q.ans); t.classList.toggle("dim", k!==q.ans && k!==A[i]); if(k===A[i]) t.classList.add("mine"); }));
     $$("#dx .qnav button").forEach(b => b.onclick = () => $("#rv"+b.dataset.i).scrollIntoView({behavior:"smooth", block:"start"}));
     $("#again").onclick = () => dtmRun(id);
     window.scrollTo(0,0);
   }
-  timer = setInterval(() => { const t = $("#tm"); if(t){ t.textContent = clock(); t.classList.toggle("low", end-Date.now() < 5*60000); } if(Date.now()>=end) finish(); }, 1000);
+  timer = setInterval(() => { const t = $("#tm"); if(t){ t.textContent = clock(); t.classList.toggle("low", end-Date.now() < Math.min(5, N/6)*60000); } if(Date.now()>=end) finish(); }, 1000);
   cleanup = () => clearInterval(timer);
   show();
 }

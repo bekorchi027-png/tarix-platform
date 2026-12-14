@@ -1,12 +1,2013 @@
 [
  {
+  "id": "ozm-01",
+  "title": "1-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-02",
+  "title": "2-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-03",
+  "title": "3-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-04",
+  "title": "4-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-05",
+  "title": "5-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-06",
+  "title": "6-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-07",
+  "title": "7-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-08",
+  "title": "8-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-09",
+  "title": "9-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-10",
+  "title": "10-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-100",
+  "title": "100-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-11",
+  "title": "11-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-12",
+  "title": "12-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-13",
+  "title": "13-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-14",
+  "title": "14-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-15",
+  "title": "15-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-16",
+  "title": "16-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-17",
+  "title": "17-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-18",
+  "title": "18-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-19",
+  "title": "19-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-20",
+  "title": "20-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-21",
+  "title": "21-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-22",
+  "title": "22-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-23",
+  "title": "23-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-24",
+  "title": "24-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-25",
+  "title": "25-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-26",
+  "title": "26-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-27",
+  "title": "27-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-28",
+  "title": "28-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-29",
+  "title": "29-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-30",
+  "title": "30-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-31",
+  "title": "31-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-32",
+  "title": "32-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-33",
+  "title": "33-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-34",
+  "title": "34-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-35",
+  "title": "35-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-36",
+  "title": "36-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-37",
+  "title": "37-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-38",
+  "title": "38-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-39",
+  "title": "39-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-40",
+  "title": "40-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-41",
+  "title": "41-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-42",
+  "title": "42-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-43",
+  "title": "43-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-44",
+  "title": "44-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-45",
+  "title": "45-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-46",
+  "title": "46-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-47",
+  "title": "47-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-48",
+  "title": "48-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-49",
+  "title": "49-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-50",
+  "title": "50-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-51",
+  "title": "51-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-52",
+  "title": "52-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-53",
+  "title": "53-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-54",
+  "title": "54-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-55",
+  "title": "55-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-56",
+  "title": "56-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-57",
+  "title": "57-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-58",
+  "title": "58-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-59",
+  "title": "59-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-60",
+  "title": "60-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-61",
+  "title": "61-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-62",
+  "title": "62-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-63",
+  "title": "63-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-64",
+  "title": "64-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-65",
+  "title": "65-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-66",
+  "title": "66-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-67",
+  "title": "67-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-68",
+  "title": "68-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-69",
+  "title": "69-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-70",
+  "title": "70-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-71",
+  "title": "71-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-72",
+  "title": "72-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-73",
+  "title": "73-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-74",
+  "title": "74-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-75",
+  "title": "75-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-76",
+  "title": "76-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-77",
+  "title": "77-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-78",
+  "title": "78-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-79",
+  "title": "79-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-80",
+  "title": "80-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-81",
+  "title": "81-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-82",
+  "title": "82-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-83",
+  "title": "83-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-84",
+  "title": "84-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-85",
+  "title": "85-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-86",
+  "title": "86-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-87",
+  "title": "87-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-88",
+  "title": "88-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-89",
+  "title": "89-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-90",
+  "title": "90-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-91",
+  "title": "91-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-92",
+  "title": "92-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-93",
+  "title": "93-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-94",
+  "title": "94-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-95",
+  "title": "95-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-96",
+  "title": "96-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-97",
+  "title": "97-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-98",
+  "title": "98-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozm-99",
+  "title": "99-variant",
+  "from": "O‘zing O‘rgan, majburiy blok",
+  "src": "bob testlari asosida",
+  "n": 10,
+  "file": "dtm/oz-majburiy.json",
+  "blok": "majburiy",
+  "own": 1
+ },
+ {
+  "id": "ozs-01",
+  "title": "1-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-02",
+  "title": "2-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-03",
+  "title": "3-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-04",
+  "title": "4-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-05",
+  "title": "5-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-06",
+  "title": "6-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-07",
+  "title": "7-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-08",
+  "title": "8-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-09",
+  "title": "9-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-10",
+  "title": "10-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-100",
+  "title": "100-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-11",
+  "title": "11-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-12",
+  "title": "12-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-13",
+  "title": "13-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-14",
+  "title": "14-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-15",
+  "title": "15-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-16",
+  "title": "16-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-17",
+  "title": "17-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-18",
+  "title": "18-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-19",
+  "title": "19-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-20",
+  "title": "20-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-21",
+  "title": "21-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-22",
+  "title": "22-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-23",
+  "title": "23-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-24",
+  "title": "24-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-25",
+  "title": "25-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-26",
+  "title": "26-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-27",
+  "title": "27-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-28",
+  "title": "28-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-29",
+  "title": "29-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-30",
+  "title": "30-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-31",
+  "title": "31-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-32",
+  "title": "32-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-33",
+  "title": "33-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-34",
+  "title": "34-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-35",
+  "title": "35-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-36",
+  "title": "36-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-37",
+  "title": "37-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-38",
+  "title": "38-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-39",
+  "title": "39-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-40",
+  "title": "40-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-41",
+  "title": "41-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-42",
+  "title": "42-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-43",
+  "title": "43-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-44",
+  "title": "44-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-45",
+  "title": "45-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-46",
+  "title": "46-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-47",
+  "title": "47-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-48",
+  "title": "48-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-49",
+  "title": "49-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-50",
+  "title": "50-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-51",
+  "title": "51-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-52",
+  "title": "52-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-53",
+  "title": "53-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-54",
+  "title": "54-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-55",
+  "title": "55-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-56",
+  "title": "56-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-57",
+  "title": "57-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-58",
+  "title": "58-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-59",
+  "title": "59-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-60",
+  "title": "60-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-61",
+  "title": "61-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-62",
+  "title": "62-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-63",
+  "title": "63-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-64",
+  "title": "64-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-65",
+  "title": "65-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-66",
+  "title": "66-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-67",
+  "title": "67-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-68",
+  "title": "68-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-69",
+  "title": "69-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-70",
+  "title": "70-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-71",
+  "title": "71-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-72",
+  "title": "72-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-73",
+  "title": "73-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-74",
+  "title": "74-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-75",
+  "title": "75-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-76",
+  "title": "76-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-77",
+  "title": "77-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-78",
+  "title": "78-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-79",
+  "title": "79-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-80",
+  "title": "80-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-81",
+  "title": "81-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-82",
+  "title": "82-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-83",
+  "title": "83-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-84",
+  "title": "84-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-85",
+  "title": "85-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-86",
+  "title": "86-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-87",
+  "title": "87-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-88",
+  "title": "88-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-89",
+  "title": "89-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-90",
+  "title": "90-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-91",
+  "title": "91-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-92",
+  "title": "92-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-93",
+  "title": "93-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-94",
+  "title": "94-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-95",
+  "title": "95-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-96",
+  "title": "96-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-97",
+  "title": "97-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-98",
+  "title": "98-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
+  "id": "ozs-99",
+  "title": "99-variant",
+  "from": "O‘zing O‘rgan, mutaxassislik bloki",
+  "src": "bob testlari asosida",
+  "n": 30,
+  "file": "dtm/oz-mutaxassislik.json",
+  "blok": "mutaxassislik",
+  "own": 1
+ },
+ {
   "id": "bmba-01",
   "title": "1-variant",
   "from": "BMBA namunasi, 1-variant",
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-01.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-02",
@@ -15,7 +2016,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-02.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-03",
@@ -24,7 +2026,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-03.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-04",
@@ -33,7 +2036,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-04.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-05",
@@ -42,7 +2046,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-05.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-06",
@@ -51,7 +2056,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-06.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-07",
@@ -60,7 +2066,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-07.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-08",
@@ -69,7 +2076,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-08.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-09",
@@ -77,7 +2085,8 @@
   "from": "BMBA namunasi, 9-variant",
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
-  "file": "dtm/bmba-09.json"
+  "file": "dtm/bmba-09.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "bmba-10",
@@ -86,7 +2095,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/bmba-10.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "smt-01",
@@ -94,7 +2104,8 @@
   "from": "So'nggi muhim test, 1-variant",
   "src": "J. Boltayev (@TESTLIDER)",
   "n": 30,
-  "file": "dtm/smt-01.json"
+  "file": "dtm/smt-01.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "smt-02",
@@ -102,7 +2113,8 @@
   "from": "So'nggi muhim test, 2-variant",
   "src": "J. Boltayev (@TESTLIDER)",
   "n": 30,
-  "file": "dtm/smt-02.json"
+  "file": "dtm/smt-02.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zam-01",
@@ -111,7 +2123,8 @@
   "src": "J. Boltayev, A. Alijonov (@TESTLIDER)",
   "n": 30,
   "file": "dtm/zam-01.json",
-  "self": 1
+  "self": 1,
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-01",
@@ -119,7 +2132,8 @@
   "from": "Ziyokor to'plami, 1-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-01.json"
+  "file": "dtm/zn-01.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-02",
@@ -127,7 +2141,8 @@
   "from": "Ziyokor to'plami, 2-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-02.json"
+  "file": "dtm/zn-02.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-03",
@@ -135,7 +2150,8 @@
   "from": "Ziyokor to'plami, 3-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-03.json"
+  "file": "dtm/zn-03.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-04",
@@ -143,7 +2159,8 @@
   "from": "Ziyokor to'plami, 4-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-04.json"
+  "file": "dtm/zn-04.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-06",
@@ -151,7 +2168,8 @@
   "from": "Ziyokor to'plami, 6-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-06.json"
+  "file": "dtm/zn-06.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-07",
@@ -159,7 +2177,8 @@
   "from": "Ziyokor to'plami, 7-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-07.json"
+  "file": "dtm/zn-07.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-08",
@@ -167,7 +2186,8 @@
   "from": "Ziyokor to'plami, 8-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-08.json"
+  "file": "dtm/zn-08.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-09",
@@ -175,7 +2195,8 @@
   "from": "Ziyokor to'plami, 9-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-09.json"
+  "file": "dtm/zn-09.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-10",
@@ -183,7 +2204,8 @@
   "from": "Ziyokor to'plami, 10-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-10.json"
+  "file": "dtm/zn-10.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-11",
@@ -191,7 +2213,8 @@
   "from": "Ziyokor to'plami, 11-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-11.json"
+  "file": "dtm/zn-11.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-12",
@@ -199,7 +2222,8 @@
   "from": "Ziyokor to'plami, 12-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-12.json"
+  "file": "dtm/zn-12.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-13",
@@ -207,7 +2231,8 @@
   "from": "Ziyokor to'plami, 13-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-13.json"
+  "file": "dtm/zn-13.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-15",
@@ -215,7 +2240,8 @@
   "from": "Ziyokor to'plami, 15-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-15.json"
+  "file": "dtm/zn-15.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-16",
@@ -223,7 +2249,8 @@
   "from": "Ziyokor to'plami, 16-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-16.json"
+  "file": "dtm/zn-16.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-17",
@@ -231,7 +2258,8 @@
   "from": "Ziyokor to'plami, 17-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-17.json"
+  "file": "dtm/zn-17.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-18",
@@ -239,7 +2267,8 @@
   "from": "Ziyokor to'plami, 18-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-18.json"
+  "file": "dtm/zn-18.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-19",
@@ -247,7 +2276,8 @@
   "from": "Ziyokor to'plami, 19-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-19.json"
+  "file": "dtm/zn-19.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-20",
@@ -255,7 +2285,8 @@
   "from": "Ziyokor to'plami, 20-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-20.json"
+  "file": "dtm/zn-20.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-21",
@@ -263,7 +2294,8 @@
   "from": "Ziyokor to'plami, 21-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-21.json"
+  "file": "dtm/zn-21.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-22",
@@ -271,7 +2303,8 @@
   "from": "Ziyokor to'plami, 22-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-22.json"
+  "file": "dtm/zn-22.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-23",
@@ -279,7 +2312,8 @@
   "from": "Ziyokor to'plami, 23-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-23.json"
+  "file": "dtm/zn-23.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-24",
@@ -287,7 +2321,8 @@
   "from": "Ziyokor to'plami, 24-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-24.json"
+  "file": "dtm/zn-24.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-25",
@@ -295,7 +2330,8 @@
   "from": "Ziyokor to'plami, 25-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-25.json"
+  "file": "dtm/zn-25.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-27",
@@ -303,7 +2339,8 @@
   "from": "Ziyokor to'plami, 27-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-27.json"
+  "file": "dtm/zn-27.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-28",
@@ -311,7 +2348,8 @@
   "from": "Ziyokor to'plami, 28-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-28.json"
+  "file": "dtm/zn-28.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-29",
@@ -319,7 +2357,8 @@
   "from": "Ziyokor to'plami, 29-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-29.json"
+  "file": "dtm/zn-29.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "zn-30",
@@ -327,7 +2366,8 @@
   "from": "Ziyokor to'plami, 30-variant",
   "src": "«Ziyokor» o'quv markazi (M. Nazarov, O'. Mamatvaliyev, I. Otaxonov)",
   "n": 30,
-  "file": "dtm/zn-30.json"
+  "file": "dtm/zn-30.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-01",
@@ -335,7 +2375,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 1-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-01.json"
+  "file": "dtm/hk-01.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-02",
@@ -343,7 +2384,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 2-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-02.json"
+  "file": "dtm/hk-02.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-03",
@@ -351,7 +2393,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 3-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-03.json"
+  "file": "dtm/hk-03.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-04",
@@ -359,7 +2402,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 4-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-04.json"
+  "file": "dtm/hk-04.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-05",
@@ -367,7 +2411,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 5-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-05.json"
+  "file": "dtm/hk-05.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-06",
@@ -375,7 +2420,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 6-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-06.json"
+  "file": "dtm/hk-06.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-07",
@@ -383,7 +2429,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 7-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-07.json"
+  "file": "dtm/hk-07.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-08",
@@ -391,7 +2438,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 8-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-08.json"
+  "file": "dtm/hk-08.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-09",
@@ -399,7 +2447,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 9-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-09.json"
+  "file": "dtm/hk-09.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-10",
@@ -407,7 +2456,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 10-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-10.json"
+  "file": "dtm/hk-10.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-11",
@@ -415,7 +2465,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 11-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-11.json"
+  "file": "dtm/hk-11.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-12",
@@ -423,7 +2474,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 12-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-12.json"
+  "file": "dtm/hk-12.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-13",
@@ -431,7 +2483,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 13-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-13.json"
+  "file": "dtm/hk-13.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-14",
@@ -439,7 +2492,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 14-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-14.json"
+  "file": "dtm/hk-14.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-15",
@@ -447,7 +2501,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 15-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-15.json"
+  "file": "dtm/hk-15.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-16",
@@ -455,7 +2510,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 16-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-16.json"
+  "file": "dtm/hk-16.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-17",
@@ -463,7 +2519,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 17-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-17.json"
+  "file": "dtm/hk-17.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-18",
@@ -471,7 +2528,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 18-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-18.json"
+  "file": "dtm/hk-18.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-19",
@@ -479,7 +2537,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 19-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-19.json"
+  "file": "dtm/hk-19.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-20",
@@ -487,7 +2546,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 20-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-20.json"
+  "file": "dtm/hk-20.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-21",
@@ -495,7 +2555,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 21-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-21.json"
+  "file": "dtm/hk-21.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-22",
@@ -503,7 +2564,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 22-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-22.json"
+  "file": "dtm/hk-22.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-23",
@@ -511,7 +2573,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 23-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-23.json"
+  "file": "dtm/hk-23.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-24",
@@ -519,7 +2582,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 24-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-24.json"
+  "file": "dtm/hk-24.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-25",
@@ -527,7 +2591,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 25-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-25.json"
+  "file": "dtm/hk-25.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-26",
@@ -535,7 +2600,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 26-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-26.json"
+  "file": "dtm/hk-26.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-27",
@@ -543,7 +2609,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 27-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-27.json"
+  "file": "dtm/hk-27.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-28",
@@ -551,7 +2618,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 28-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-28.json"
+  "file": "dtm/hk-28.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-29",
@@ -559,7 +2627,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 29-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-29.json"
+  "file": "dtm/hk-29.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-30",
@@ -567,7 +2636,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 30-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-30.json"
+  "file": "dtm/hk-30.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-31",
@@ -575,7 +2645,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 31-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-31.json"
+  "file": "dtm/hk-31.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-32",
@@ -583,7 +2654,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 32-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-32.json"
+  "file": "dtm/hk-32.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-33",
@@ -591,7 +2663,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 33-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-33.json"
+  "file": "dtm/hk-33.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-34",
@@ -599,7 +2672,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 34-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-34.json"
+  "file": "dtm/hk-34.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-35",
@@ -607,7 +2681,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 35-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-35.json"
+  "file": "dtm/hk-35.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-36",
@@ -615,7 +2690,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 36-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-36.json"
+  "file": "dtm/hk-36.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-37",
@@ -623,7 +2699,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 37-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-37.json"
+  "file": "dtm/hk-37.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-38",
@@ -631,7 +2708,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 38-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-38.json"
+  "file": "dtm/hk-38.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-39",
@@ -639,7 +2717,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 39-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-39.json"
+  "file": "dtm/hk-39.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-40",
@@ -647,7 +2726,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 40-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-40.json"
+  "file": "dtm/hk-40.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-41",
@@ -655,7 +2735,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 41-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-41.json"
+  "file": "dtm/hk-41.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-42",
@@ -663,7 +2744,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 42-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-42.json"
+  "file": "dtm/hk-42.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-43",
@@ -671,7 +2753,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 43-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-43.json"
+  "file": "dtm/hk-43.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-44",
@@ -679,7 +2762,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 44-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-44.json"
+  "file": "dtm/hk-44.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-45",
@@ -687,7 +2771,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 45-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-45.json"
+  "file": "dtm/hk-45.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-46",
@@ -695,7 +2780,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 46-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-46.json"
+  "file": "dtm/hk-46.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-47",
@@ -703,7 +2789,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 47-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-47.json"
+  "file": "dtm/hk-47.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-48",
@@ -711,7 +2798,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 48-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-48.json"
+  "file": "dtm/hk-48.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-49",
@@ -719,7 +2807,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 49-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-49.json"
+  "file": "dtm/hk-49.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "hk-50",
@@ -727,7 +2816,8 @@
   "from": "Abdurazzaqov–Hikmatov to'plami, 50-variant",
   "src": "A. Abdurazzaqov, B. Hikmatov (@Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/hk-50.json"
+  "file": "dtm/hk-50.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-01",
@@ -735,7 +2825,8 @@
   "from": "O'rol Amirov to'plami, 1-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-01.json"
+  "file": "dtm/oa-01.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-02",
@@ -743,7 +2834,8 @@
   "from": "O'rol Amirov to'plami, 2-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-02.json"
+  "file": "dtm/oa-02.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-03",
@@ -751,7 +2843,8 @@
   "from": "O'rol Amirov to'plami, 3-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-03.json"
+  "file": "dtm/oa-03.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-04",
@@ -759,7 +2852,8 @@
   "from": "O'rol Amirov to'plami, 4-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-04.json"
+  "file": "dtm/oa-04.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-05",
@@ -767,7 +2861,8 @@
   "from": "O'rol Amirov to'plami, 5-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-05.json"
+  "file": "dtm/oa-05.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-06",
@@ -775,7 +2870,8 @@
   "from": "O'rol Amirov to'plami, 6-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-06.json"
+  "file": "dtm/oa-06.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-07",
@@ -783,7 +2879,8 @@
   "from": "O'rol Amirov to'plami, 7-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-07.json"
+  "file": "dtm/oa-07.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-08",
@@ -791,7 +2888,8 @@
   "from": "O'rol Amirov to'plami, 8-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-08.json"
+  "file": "dtm/oa-08.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-09",
@@ -799,7 +2897,8 @@
   "from": "O'rol Amirov to'plami, 9-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-09.json"
+  "file": "dtm/oa-09.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-10",
@@ -807,7 +2906,8 @@
   "from": "O'rol Amirov to'plami, 10-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-10.json"
+  "file": "dtm/oa-10.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-11",
@@ -815,7 +2915,8 @@
   "from": "O'rol Amirov to'plami, 11-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-11.json"
+  "file": "dtm/oa-11.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-12",
@@ -823,7 +2924,8 @@
   "from": "O'rol Amirov to'plami, 12-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-12.json"
+  "file": "dtm/oa-12.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-13",
@@ -831,7 +2933,8 @@
   "from": "O'rol Amirov to'plami, 13-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-13.json"
+  "file": "dtm/oa-13.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-14",
@@ -839,7 +2942,8 @@
   "from": "O'rol Amirov to'plami, 14-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-14.json"
+  "file": "dtm/oa-14.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-15",
@@ -847,7 +2951,8 @@
   "from": "O'rol Amirov to'plami, 15-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-15.json"
+  "file": "dtm/oa-15.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-16",
@@ -855,7 +2960,8 @@
   "from": "O'rol Amirov to'plami, 16-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-16.json"
+  "file": "dtm/oa-16.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-17",
@@ -863,7 +2969,8 @@
   "from": "O'rol Amirov to'plami, 17-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-17.json"
+  "file": "dtm/oa-17.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-18",
@@ -871,7 +2978,8 @@
   "from": "O'rol Amirov to'plami, 18-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-18.json"
+  "file": "dtm/oa-18.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-19",
@@ -879,7 +2987,8 @@
   "from": "O'rol Amirov to'plami, 19-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-19.json"
+  "file": "dtm/oa-19.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-20",
@@ -887,7 +2996,8 @@
   "from": "O'rol Amirov to'plami, 20-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-20.json"
+  "file": "dtm/oa-20.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-21",
@@ -895,7 +3005,8 @@
   "from": "O'rol Amirov to'plami, 21-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-21.json"
+  "file": "dtm/oa-21.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-22",
@@ -903,7 +3014,8 @@
   "from": "O'rol Amirov to'plami, 22-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-22.json"
+  "file": "dtm/oa-22.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-23",
@@ -911,7 +3023,8 @@
   "from": "O'rol Amirov to'plami, 23-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-23.json"
+  "file": "dtm/oa-23.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-24",
@@ -919,7 +3032,8 @@
   "from": "O'rol Amirov to'plami, 24-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-24.json"
+  "file": "dtm/oa-24.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-25",
@@ -927,7 +3041,8 @@
   "from": "O'rol Amirov to'plami, 25-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-25.json"
+  "file": "dtm/oa-25.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-26",
@@ -935,7 +3050,8 @@
   "from": "O'rol Amirov to'plami, 26-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-26.json"
+  "file": "dtm/oa-26.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-27",
@@ -943,7 +3059,8 @@
   "from": "O'rol Amirov to'plami, 27-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-27.json"
+  "file": "dtm/oa-27.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-28",
@@ -951,7 +3068,8 @@
   "from": "O'rol Amirov to'plami, 28-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-28.json"
+  "file": "dtm/oa-28.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-29",
@@ -959,7 +3077,8 @@
   "from": "O'rol Amirov to'plami, 29-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-29.json"
+  "file": "dtm/oa-29.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-30",
@@ -967,7 +3086,8 @@
   "from": "O'rol Amirov to'plami, 30-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-30.json"
+  "file": "dtm/oa-30.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-31",
@@ -975,7 +3095,8 @@
   "from": "O'rol Amirov to'plami, 31-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-31.json"
+  "file": "dtm/oa-31.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-32",
@@ -983,7 +3104,8 @@
   "from": "O'rol Amirov to'plami, 32-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-32.json"
+  "file": "dtm/oa-32.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-33",
@@ -991,7 +3113,8 @@
   "from": "O'rol Amirov to'plami, 33-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-33.json"
+  "file": "dtm/oa-33.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-34",
@@ -999,7 +3122,8 @@
   "from": "O'rol Amirov to'plami, 34-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-34.json"
+  "file": "dtm/oa-34.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-35",
@@ -1007,7 +3131,8 @@
   "from": "O'rol Amirov to'plami, 35-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-35.json"
+  "file": "dtm/oa-35.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-36",
@@ -1015,7 +3140,8 @@
   "from": "O'rol Amirov to'plami, 36-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-36.json"
+  "file": "dtm/oa-36.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-37",
@@ -1023,7 +3149,8 @@
   "from": "O'rol Amirov to'plami, 37-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-37.json"
+  "file": "dtm/oa-37.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-38",
@@ -1031,7 +3158,8 @@
   "from": "O'rol Amirov to'plami, 38-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-38.json"
+  "file": "dtm/oa-38.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-39",
@@ -1039,7 +3167,8 @@
   "from": "O'rol Amirov to'plami, 39-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-39.json"
+  "file": "dtm/oa-39.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-40",
@@ -1047,7 +3176,8 @@
   "from": "O'rol Amirov to'plami, 40-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-40.json"
+  "file": "dtm/oa-40.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-41",
@@ -1055,7 +3185,8 @@
   "from": "O'rol Amirov to'plami, 41-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-41.json"
+  "file": "dtm/oa-41.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-42",
@@ -1063,7 +3194,8 @@
   "from": "O'rol Amirov to'plami, 42-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-42.json"
+  "file": "dtm/oa-42.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-43",
@@ -1071,7 +3203,8 @@
   "from": "O'rol Amirov to'plami, 43-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-43.json"
+  "file": "dtm/oa-43.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-44",
@@ -1079,7 +3212,8 @@
   "from": "O'rol Amirov to'plami, 44-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-44.json"
+  "file": "dtm/oa-44.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-45",
@@ -1087,7 +3221,8 @@
   "from": "O'rol Amirov to'plami, 45-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-45.json"
+  "file": "dtm/oa-45.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-49",
@@ -1095,7 +3230,8 @@
   "from": "O'rol Amirov to'plami, 49-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-49.json"
+  "file": "dtm/oa-49.json",
+  "blok": "mutaxassislik"
  },
  {
   "id": "oa-50",
@@ -1103,6 +3239,7 @@
   "from": "O'rol Amirov to'plami, 50-variant",
   "src": "O'rol Amirov (to'plovchi B. Hikmatov, @Tarixdan_testlar_BH)",
   "n": 30,
-  "file": "dtm/oa-50.json"
+  "file": "dtm/oa-50.json",
+  "blok": "mutaxassislik"
  }
 ]

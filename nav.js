@@ -25,7 +25,7 @@
     ["Testlar", [
       ["ms", "Milliy sertifikat", "300 ta to'liq variant, 90 daqiqa", "/#variantlar", "#6d7dff"],
       ["mavzu", "Mavzuli testlar", "5–11-sinf darsliklari, bob va mavzular", M+"#mavzu", "#2fbf8f"],
-      ["dtm", "DTM testlari", "BMBA namunasidagi 30 talik bloklar", M+"#dtm", "#3fa2e8"],
+      ["dtm", "DTM testlari", "Majburiy va mutaxassislik bloklari", M+"#dtm", "#3fa2e8"],
       ["viktorina", "Tezkor viktorina", "Vaqtga qarshi savollar, reyting", M+"#viktorina", "#f5a623"]]],
     ["Xarita va vaqt", [
       ["joylar", "Joy nomlari xaritasi", "Davlat chegaralari yillar kesimida", M+"#joylar", "#16c2b3"],
